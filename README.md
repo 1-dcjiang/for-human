@@ -1,86 +1,103 @@
 # FH-1.0 (Draft) — For Human
 
-**本文是草稿，未定稿，不是法律意见。在真正懂许可证的人看过之前，不要据此做决策。**
+**草稿 v0.3，未定稿，无徽章，不是法律意见。** 在真正懂许可证的人看过、且有另外几个项目独立采用过之前，不要据此做决策。
 
-中文摘要：FH-1.0 想给「源码公开、但带有主体/行为限制」的作品一个可判定的名字，与开源并行而不冒充开源。目前有三个没解决的问题（F2/F3 边界、F4 无中立第三方、自我认证），见下文 Open Problems。欢迎直接在 Issues 里拆。
+中文摘要：FH 想给「源码公开 + 带限制」的作品一个可判定的名字，与开源并行、不冒充开源。v0.3 把排除条件从「用途领域」改成「违反作品明文写明的规矩」，并给程序加了两根牙：公开排除台账、逾期不回应即恢复权利。徽章延后，本版只给自查清单。
 
 ---
 
 ## Status
 
-Draft v0.2, first public airing. Three problems below are unresolved, and one of them (P1) may be fatal to the framing rather than merely to the wording. Treat this as a question, not a standard.
+Draft v0.3. 无徽章，无登记处，无认证。三个 Open Problems 仍未完全关闭；P1 改成了新的切法但也只解决了一半，见下文。
 
 ## What this is
 
-A proposed **category** — a name plus a conformance test — for work whose source is public and whose terms limit *what a party may do*, with a cure path, rather than excluding parties by identity.
-
-It is not a license. `MITNC-1.0` was its first candidate implementation; see P1 for why that implementation does not currently qualify.
+一个**类别**的提议：名字 + 一致性检验，用来描述那些源码公开、且限制“违反明文规矩”的作品。不是许可证。
 
 ## What this is not
 
-- **Not open source, and makes no claim to be.** OSD §5 (no discrimination against persons or groups) and §6 (no discrimination against fields of endeavor) rule out actor-based exclusion. This category sits beside open source, not inside it.
-- **Not an ethical-use license family.** Those bind every user to permitted purposes. This one conditions rights on conduct with a cure path.
-- **Not certified.** No registry, no auditor, no badge that means anything beyond "the maintainer says so".
+- **不是开源，也不声称应该被算作开源。** OSD §5（不得歧视个人或群体）、§6（不得限制使用领域）排除了这类条款。
+- **不是伦理用途许可。** 那类条款绑定每个使用者的目的；这里绑定的是“是否遵守本文写明的规矩”。
+- **未认证。** 没有任何徽章或登记处。你自己写、自己查、自己声明。
 
 ## Open Problems
 
-These are listed before the definition on purpose. A definition that presents itself as settled while these are open is worse than no definition.
+### P1 — F3 的新切法只解决了一半
 
-### P1 — F2 and F3 contradict each other (possibly fatal)
+v0.2 的问题是：若排除触发条件就是“拿去训练”，那它效果上就是用途限制，只是换了措辞。
 
-If the excluded conduct is "using this work to train a model", then every party that performs it is excluded, and the condition is identical in effect to a field-of-endeavor restriction. Calling it "conduct-based" rather than "use-based" is a change of vocabulary, not of substance.
+v0.3 改成：**不按领域排除，只按“违反本文写明的规矩”排除**——无视 TDM opt-out、删除署名、剥除许可、向已违规方再许可。这确实把“违规的人”和“某一类用途”分开了：授权先给所有人，条件是合规，不合规才终止。结构上相当于 GPLv3 §8（违约终止、可补救后恢复），而不是先验的群体排除。
 
-**An honest statement of the distinction:**
+**但只解决了一半，剩下的一半必须写清楚：**
 
-- *Use restriction:* "This work may not be used to train large language models." Applies to everyone equally, forever, no cure, no list.
-- *Conduct-conditioned termination:* "A party that uses this work to train a general-purpose model, and does not stop within 90 days of written notice, loses its grant when that period expires." Does not trigger for a party that was never noticed; stops when the conduct stops; decides a party's *status*, not a purpose category.
+如果“规矩”本身是“不得用于训练”，而训练这件事没有任何合规形态，那么“合规即不被排除”对想训练的主体就是空的——**效果仍然是用途限制**。换措辞不改结果。
 
-The structural difference is real but narrow: it is the difference between denying a grant up front and terminating a grant on breach, which is the mechanism GPLv3 §8 already uses inside an OSI-approved license.
+所以 F3 附带一条硬要求：条款必须**可被满足**。一个主体若无法以任何形式遵守某条规矩，那条规矩实质上是用途限制，许可方必须把它标为用途限制，不得标为行为排除。这条要求会让一部份想写“禁止训练”的人不舒服，但它是这个切法能否成立的前提。
 
-**Consequence:** `MITNC-1.0` as written is an *a priori* exclusion, so it does not satisfy this category. FH-1.0 would describe a future version of that license, not the current one. If that makes the category useless for its original purpose, better to know now.
+**后果：** `MITNC-1.0` 是先验排除，因此不符合本类别。FH 描述的是将来某个版本的形状。
 
-### P2 — F4 needs a neutral party that does not exist
+### P2 — F4 需要一个不存在的中立方，但可以靠默认规则绕过去
 
-Notice, appeal, and annual review are meaningless when the licensor is also the judge and the only party. Three partial fixes, none sufficient alone:
+作者既是当事人又是裁判。v0.3 用三条不依赖第三方的机制对冲：
 
-1. **Lapse on silence.** If the licensor does not answer an appeal within 30 days, the restriction is suspended until it does. Self-executing; needs no third party.
-2. **A named reviewer is mandatory.** If the license cannot name a real, reachable reviewer other than the licensor — an individual, a foundation, an arbitration service — it does not conform.
-3. **Annual review means a published diff.** Not "we reviewed it", but a dated public list of additions and removals. No diff published means all restrictions lapse.
+1. **公开排除台账。** 每一次排除都要写进仓库里的 `EXCLUSIONS.md`：谁、违反哪条、证据链接、通知日期、补救截止日、当前状态、恢复日期。不登记 = 未生效。
+2. **申诉走公开 issue。** 被排除方在仓库 issue 里提出，双方陈述均公开可阅。
+3. **逗期即输。** 作者超过 **14 天** 未回应申诉，排除自动暂停；超过 **30 天** 未处理，权利默认恢复。拖延不处理算对方赢。
 
-**Still unresolved:** who pays for a reviewer, what happens when the named reviewer disappears, and whether any of this is worth its cost on a single-person project.
+这三条让“可争议”有了真实成本。立法上它们占不了位，但至少把“纸面程序”变成了“不做事就丢权利”。
 
-### P3 — Self-certification
+**仍未解决：** 谁负审阅这 14 天的成本；作者长期不活跃时台账如何收敛；恶意申诉刷屏如何限流。
 
-A project that writes the definition, publishes the badge, and awards the badge to itself has certified nothing. The honest version is therefore:
+### P3 — 自我认证
 
-- Badge text says **"claims FH-1.0 conformance"**, not "For Human 1.0".
-- Conformance is self-declared and unverified until an independent registry exists.
-- This repository will not operate that registry, because a registry run by the definition's author has the same problem one level up.
+v0.3 直接取消徽章。第一版只提供**自查清单**，不提供任何可贴的标识。理由：自己写定义、自己发徽章、自己领徽章，不构成任何认证；提前发徽章只会把这个类别变成一种表态符号。等出现第二个独立采用者、且有人愿意维护一份外部清单时，再谈徽章。
 
-## Draft definition v0.2
+## Draft definition v0.3
 
-A work conforms if F1–F5 hold.
-
-| | Condition | Requirement |
+| | 条件 | 要求 |
 |---|---|---|
-| F1 | Source complete | Complete corresponding source, no gate, no fee, no registration |
-| F2 | Grant to everyone | Every party receives the same grant, commercial use included, with no a priori exclusion by identity |
-| F3 | Conditions, not classes | Any limitation is written as a condition with a cure period; non-compliance terminates the grant rather than pre-emptively excluding a class |
-| F4 | Procedure | Written notice, 90-day cure, 30-day lapse on silence, a named reviewer other than the licensor, annual published diff |
-| F5 | Machine-readable | Any TDM reservation expressed in a standard form (EU DSM Art. 4(3), W3C TDMRep) |
+| F1 | 源码完整 | 完整对应源码，无门槛、无费用、无需注册 |
+| F2 | 向所有人授权 | 每个主体获得相同授权，含商用，不按身份做先验排除，不按领域限制 |
+| F3 | 只排除违规者 | 排除仅因某主体违反了作品明文写明的条款；条款必须可被满足（见 P1）；不合规终止授权，而非预先排除一类人 |
+| F4 | 程序 | 书面通知、90 天补救、公开排除台账、公开 issue 申诉、逾期即恢复（14/30 天） |
+| F5 | 机器可读 | TDM 保留声明用标准形式（EU DSM 4(3)、W3C TDMRep） |
 
-F2 and F3 are the pair under strain in P1. Until P1 is answered, treat them as a hypothesis, not a rule.
+### F3 合格条款（示例）
 
-## A limit that no wording fixes
+可作为排除依据的典型条款：
 
-Copyright grants are irrevocable once made. A public repository distributes to everyone who clones it. Any restriction here therefore binds future distribution, not copies already obtained. No procedure in F4 changes that, and a definition that implies otherwise would be misleading.
+- 保留署名与许可文本，不得剥除；
+- 再分发时传递同等条款；
+- 不得向已知违规方再许可；
+- 遵守公开发布的机器可读 TDM 保留声明。
 
-## Relationship to the Open Source Definition
+**不可**作为排除依据的：国籍、民族、宗教、政治观点、性别、组织身份，以及任何无法被任何主体以任何形式满足的条款（除非该条款被明确标为用途限制）。
 
-This category does not seek OSD amendment and does not argue that OSI is wrong. OSD §5 and §6 exist so that "open source" means something predictable; a category that exempts itself from that predictability is not an improvement to the term, it is a different term. The two should stay distinct, and this document is explicit about which side it is on.
+### 自查清单
 
-## Feedback
+| # | 检查项 | 通过条件 |
+|---|---|---|
+| 1 | 源码完整 | 无需申请即可取得 |
+| 2 | 授权面向所有人 | 明确授予商用，无领域限制 |
+| 3 | 无身份排除 | 全文无人群/机构身份清单 |
+| 4 | 条款可满足 | 每条被当作排除依据的规矩都有合规形态 |
+| 5 | 书面通知 | 排除前必须发出并记录 |
+| 6 | 90 天补救 | 有明确期限与恢复条件 |
+| 7 | 公开台账 | `EXCLUSIONS.md` 存在且逐条记录 |
+| 8 | 公开申诉 | issue 路径写明 |
+| 9 | 逗期即恢复 | 14 / 30 天规则写进正文 |
+| 10 | 机器可读 | TDM 保留声明已发布 |
 
-Open an issue. The three problems above are the ones worth arguing about; naming, badge text, and formatting are not.
+## 一条写不掉的限制
 
-Nothing in this repository is legal advice. If any of it matters to you, take it to someone qualified in your jurisdiction.
+版权授权一旦给出则不可撤销。公开仓库等于向所有 clone 过的人分发过，任何限制只能约束**未来分发**，管不住已经拿到的副本。同理，已经训练进模型的内容无法“撤回”，所以 90 天补救期在训练场景里往往是空的。这两点不因为程序写得漂亮而改变。
+
+## 与开源定义的关系
+
+不寻求修改 OSD，也不主张 OSI 判断错了。§5 和 §6 让“开源”这个词有可预期性；一个要求豁免于该可预期性的类别，不是对它的改良，而是另一个词。两者应当分开，本文明确自己站在哪一边。
+
+## 意见征集
+
+本版先挂出来收意见，不急着定稿。值得争论的是 P1 剩下的一半、P2 的三个未解决项；名字、排版、徽章都不值得争。
+
+本仓库不构成法律意见。如与你的利益相关，请找懂你所在法域的人看。
