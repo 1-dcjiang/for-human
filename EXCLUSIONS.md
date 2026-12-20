@@ -1,6 +1,6 @@
 # Optional exclusion register (experimental)
 
-This file is an optional implementation template for projects that already have actual license terms providing for enforcement, termination, cure, restoration, or appeal.
+This file is an optional implementation template for projects that already have actual license terms providing for advance exclusion, enforcement, termination, cure, restoration, or appeal.
 
 It is **not required by For Human**. Using it does not show that a project benefits humanity, and an entry in this file does not create, validate, or terminate legal rights by itself.
 
@@ -12,20 +12,30 @@ Do not publish personal information, confidential material, or evidence that you
 
 Any grounds for exclusion, notice requirements, cure periods, appeal routes, response deadlines, and restoration rules must come from the actual governing terms. This template does not supply them.
 
+## Advance exclusions
+
+For an advance exclusion, identify the exact license clause that excludes the named individual or organization before use. Record the publicly recognized grounds required by H3, including links to multiple independent and credible public findings, the scope of the exclusion, and its next review date.
+
+Naming a person or organization is not enough. Social-media metrics, repetition, the author's assertion, and unverified allegations do not establish public recognition. Do not list a nationality, ethnicity, religion, political group, gender, or other broad class of people as a target.
+
+An advance exclusion must be removed when its public grounds no longer hold. Material disagreement among credible sources should be recorded rather than omitted.
+
 ## Recording an action
 
 If this register is used, each entry should identify:
 
-1. the work and license version to which the action relates;
-2. the responsible organization or an appropriate identifier for the affected party;
-3. the specific clause allegedly violated;
-4. lawfully publishable evidence or a reference to a redacted record;
-5. the written notice and its date;
-6. any cure period and deadline provided by the governing terms;
-7. the current status and reasons for the decision;
-8. the available appeal route;
-9. any response or restoration deadline provided by the governing terms; and
-10. the resolution and restoration date, if applicable.
+1. whether the action is an advance exclusion or a conduct-based enforcement action;
+2. the work and license version to which the action relates;
+3. the specifically named individual or organization and the bounded scope of the exclusion;
+4. the specific human-progress ground or clause allegedly violated;
+5. for an advance exclusion, the independent public findings supporting recognition and any material disagreement;
+6. other lawfully publishable evidence or a reference to a redacted record;
+7. the written notice and its date, where applicable;
+8. any cure period and deadline provided by the governing terms;
+9. the current status and reasons for the decision;
+10. the available correction or appeal route;
+11. the next review date and any response or restoration deadline provided by the governing terms; and
+12. the resolution, restoration, or removal date, if applicable.
 
 Correct material errors visibly. Do not silently rewrite a contested history, but remove or redact information when necessary for privacy, safety, confidentiality, or legal compliance. Record why the redaction occurred.
 
@@ -39,9 +49,9 @@ Silence, delay, or the absence of a register entry should not be assumed to have
 
 ## Register template
 
-| ID | Work / license version | Party or identifier | Clause | Evidence / redaction note | Notice date | Cure deadline | Status and reasons | Appeal route | Resolution / restoration |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| — | — | — | — | — | — | — | No actions recorded | — | — |
+| ID | Type | Work / license version | Named target and scope | Ground / clause | Independent findings / evidence / redaction note | Notice / cure | Status and reasons | Correction / appeal route | Next review | Resolution / restoration / removal |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| — | — | — | — | — | — | — | No actions recorded | — | — | — |
 
 ## Optional public appeal format
 

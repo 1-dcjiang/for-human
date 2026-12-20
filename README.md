@@ -2,11 +2,11 @@
 
 **Proposed draft v0.4. Unfinished, unreviewed, no badge, no registry, no certification. This is not legal advice. Do not rely on this draft as the basis for legal, safety, or business decisions.**
 
-> For Human asks what it would mean for source-available works to serve humanity. Its starting commitments are human welfare, dignity, agency, and broadly shared public benefit. Rules and enforcement mechanisms are possible tools, not the goal.
+> For Human asks when the demands of human progress might justify special treatment within the Open Source Definition. Its starting commitments are human welfare, dignity, agency, and broadly shared public benefit. Advance exclusions and use restrictions are possible exceptions to evaluate under strict conditions, not the goal.
 
 ## Status
 
-FH is an early-stage design framework and a request for criticism. It is not a license, a legal standard, an ethical certification, or a finished definition.
+FH is an early-stage reform proposal and design framework, and a request for criticism. It is not a license, a legal standard, an ethical certification, or a finished definition.
 
 Draft v0.4 deliberately reframes the project. Earlier drafts focused too heavily on exclusion procedures. Those procedures may be useful in some circumstances, but procedural compliance does not establish that a work benefits people.
 
@@ -18,11 +18,13 @@ Publicly available source can support learning, inspection, reuse, and accountab
 
 Authors sometimes add restrictions to publicly available works. Some restrictions target particular people or organizations; others limit fields of use. Calling a restriction “behavior-based” does not change its practical effect. FH aims to make these choices more explicit and open to challenge, rather than hiding them behind a new label.
 
-FH was prompted partly by discussions about identity-based exclusion, including `MITNC-1.0`, but its purpose is broader than responding to any one license, organization, or technology.
+FH was prompted partly by discussions about identity-based exclusion, including `MITNC-1.0`, but its purpose is broader than responding to any one license, organization, or technology. FH does not judge the legitimacy of `MITNC-1.0` itself. Its focus is the broader problem that public availability and human benefit are often conflated, and whether a demonstrated human-benefit purpose should ever receive special treatment within the Open Source Definition (OSD).
+
+FH explicitly seeks such special treatment, including a narrowly bounded ability to exclude specific individuals or organizations in advance when the requirements in H3 are met. This is a reform proposal: it is not a claim that the current OSD already contains a human-benefit or human-progress exception, nor that an author's declaration of good intent or a public accusation should be sufficient to obtain one.
 
 ## What “For Human” means
 
-“For Human” means **for the benefit of people**. It does not mean “humans-only,” and it is not inherently anti-AI.
+“For Human” means **for the benefit of people and in support of human progress**. It does not mean “humans-only,” and it is not inherently anti-AI. Human progress is not equated with greater technical capability or commercial growth; it must be assessed through human welfare, dignity, agency, and public benefit.
 
 The people affected by a work may include those who never choose to use it. Benefits and harms may also be distributed unevenly. A statement that a work is “good for humanity” is therefore the beginning of an argument, not evidence that the argument has been won.
 
@@ -32,6 +34,7 @@ Good intentions, public source code, a TDM reservation, and an appeal procedure 
 
 FH currently consists of:
 
+- a proposal for narrowly defined, reviewable human-benefit exceptions within the OSD, including limited advance exclusions under H3;
 - a purpose-centered vocabulary for discussing source-available works;
 - a set of design commitments;
 - a Human Impact Statement for making claims and uncertainties visible;
@@ -42,9 +45,10 @@ FH currently consists of:
 
 FH is not:
 
-- an open-source definition or a request for special treatment within the Open Source Definition;
+- a claim that the current Open Source Definition already provides special treatment for human-benefit claims;
 - a license that grants or removes legal rights by itself;
 - a certification that a work is ethical, safe, or beneficial;
+- permission to exclude people based on nationality, ethnicity, religion, political views, gender, or similar group characteristics;
 - a substitute for technical safeguards, institutional governance, democratic decision-making, or professional legal advice; or
 - a claim that one author can decide what is good for everyone.
 
@@ -64,15 +68,25 @@ Publish the complete materials needed to inspect and modify the work, without fe
 
 Public inspectability supports scrutiny, but it does not guarantee accountability, safety, or shared benefit.
 
-### H3 — Equal starting access
+### H3 — Equal treatment by default; narrowly recognized advance exclusions
 
-Do not maintain an advance exclusion list based on names, nationality, ethnicity, religion, political views, gender, organizational identity, or similar characteristics. Every person and organization should receive the same initial access and license offer.
+Every person and organization should receive the same initial access and license offer unless a specific advance exclusion satisfies every requirement in this commitment. FH may permit an advance exclusion only of specifically identified individuals or organizations. It must never be used to exclude people based on nationality, ethnicity, religion, political views, gender, or similar group characteristics.
 
-A restriction that targets an identity must be recognized as an identity-based restriction. It cannot be made compatible with this commitment by changing its wording.
+An advance exclusion must satisfy all of the following:
+
+- **Human-progress ground.** The reason is concrete conduct that seriously undermines human welfare, dignity, agency, public benefit, or progress—not identity, belief, lawful competition, criticism, or the author's commercial interest.
+- **Publicly recognized grounds.** The grounds are supported by broad and documented agreement among multiple independent, credible, and publicly accessible sources or institutions. The relevant findings and reasoning must be available for inspection. “Publicly recognized” does not mean social-media popularity, a vote, an author's assertion, or repeated but unverified allegations.
+- **Named and bounded target.** The exclusion names the specific individual or organization and defines its scope. It does not automatically extend to employees, users, customers, affiliates, or unrelated third parties unless the actual license separately and explicitly justifies such coverage.
+- **Necessity and proportionality.** The exclusion is directly connected to the stated human-progress purpose, and no narrower measure would adequately address the harm.
+- **Review and correction.** The exclusion has a stated review date, is withdrawn when its grounds no longer hold, and provides a realistic way to submit corrections or appeal where feasible and safe.
+
+No person or organization is inherently or permanently “recognized” as an exclusion target. Recognition attaches to a named party only in relation to specific public grounds and evidence, remains contestable, and must be reassessed. FH itself does not maintain or confer such recognition.
+
+An advance exclusion remains an identity-based exclusion even when its justification is based on conduct. The evidence changes its justification, not its classification.
 
 ### H4 — Explicit, proportionate, and satisfiable limitations
 
-Any limitation should be written clearly, connected to the stated purpose, no broader than necessary, and possible to satisfy.
+Any limitation other than a valid H3 advance exclusion should be written clearly, connected to the stated purpose, no broader than necessary, and possible to satisfy.
 
 If an entire field of use has no compliant form, disclose that the term is a field-of-use restriction. Do not describe it as a behavior-based exclusion merely because termination occurs after a violation.
 
@@ -123,20 +137,22 @@ The following are tools to evaluate, not requirements for calling a project “F
 | Machine-readable TDM reservation | Express a rights reservation in a standard form where applicable | It is not inherently pro-human, and its legal effect depends on context and law |
 | Notice and cure | Reduce surprise and allow correctable violations to be fixed | A cure period may not address irreversible harm |
 | Appeal and restoration | Correct mistakes and reduce arbitrary enforcement | Procedures can be gamed, costly, inaccessible, or controlled by the same author whose decision is challenged |
-| Public exclusion register | Make enforcement patterns visible | It may expose personal data, amplify accusations, enable harassment, or create defamation and safety risks |
+| Public exclusion register | Make advance exclusions and enforcement patterns visible | It may expose personal data, amplify accusations, enable harassment, or create defamation and safety risks |
 | Response or restoration deadlines | Reduce indefinite uncertainty | Deadlines may be arbitrary, difficult to maintain, or ineffective unless reflected in the actual license |
 
 `EXCLUSIONS.md` is retained as an **optional experimental template**, not as an FH requirement. Authors should not publish accusations or personal information merely to follow the template.
 
-## Relationship to open source and source-available works
+## Relationship to the Open Source Definition
 
-FH does not seek to redefine open source.
+FH **does seek special treatment within the Open Source Definition**. Specifically, it asks whether the OSD should recognize a narrowly defined and reviewable exception for restrictions that can be shown to serve a human-benefit purpose. That is a deliberate reform position, not an attempt to disguise a source-available license as open source under the OSD as it stands today.
 
-The Open Source Definition addresses different questions in different clauses. OSD §5 concerns discrimination against persons or groups; OSD §6 concerns restriction of fields of endeavor. A license does not become open source because an identity restriction is relabeled as a behavioral condition, or because a use restriction is relabeled as a compliance rule.
+The current OSD addresses different questions in different clauses. OSD §5 concerns discrimination against persons or groups; OSD §6 concerns restriction of fields of endeavor. A license does not become open source merely because an identity restriction is relabeled as a behavioral condition, or because a use restriction is relabeled as a compliance rule.
 
-If a work’s actual terms are incompatible with the Open Source Definition, describe the work as **source-available**, not open source. When in doubt, state the restrictions plainly instead of relying on a category name.
+Unless and until the OSD is formally changed, a work whose actual terms are incompatible with it remains **source-available, not open source**. Advocating an exception does not authorize a project to claim that the exception already exists.
 
-The reverse inference also matters: open-source status does not, by itself, prove that a particular application benefits humanity. FH’s human-impact questions remain separate from the open-source question.
+The request concerns both §5 and §6. Under §5, FH seeks only the narrow advance-exclusion exception defined in H3 for specifically identified individuals or organizations with publicly recognized grounds. It does not seek permission to exclude nationalities, ethnicities, religions, political groups, genders, or other broad classes of people. Under §6, FH asks whether a field-of-use restriction could qualify when it satisfies H4 and is supported by the Human Impact Statement. Neither exception is self-executing, and neither follows merely from invoking humanity or progress.
+
+Open-source status does not, by itself, prove that a particular application benefits humanity. Conversely, a human-benefit claim does not, by itself, prove that an exception to the OSD is justified. FH exists to examine what evidence, limits, review, and accountability such an exception would require.
 
 ## What FH cannot solve
 
@@ -184,11 +200,19 @@ There is no universal metric for human benefit. Different works require differen
 
 FH currently asks authors to state uncertainties and review conditions, but it does not prescribe a universal evaluation method.
 
+### P6 — How should public recognition be established?
+
+Public recognition can be manipulated by states, platforms, concentrated media ownership, or coordinated campaigns. Requiring multiple independent sources reduces but does not eliminate this risk. Credible institutions may also disagree across jurisdictions and communities.
+
+FH still needs a more precise method for evaluating source independence, material disagreement, the quality of public findings, and the point at which recognition has decayed or must be withdrawn. Until then, “publicly recognized” remains an evidentiary threshold to argue about, not a status that an author can simply announce.
+
 ## Honesty checklist
 
 This checklist is for self-review. It is not a certification test.
 
 - Have I stated who is expected to benefit and who may be harmed?
+- For every advance exclusion, have I published independent evidence, a bounded target, a review date, and a correction route?
+- Have I avoided treating popularity, repetition, or accusations as public recognition?
 - Have I considered people affected without using the work?
 - Are all limitations explicit and possible to satisfy?
 - Have I acknowledged when a rule operates as a field-of-use restriction?
@@ -231,7 +255,8 @@ Please use issues for contested questions and pull requests for concrete textual
 - Added the Human Impact Statement.
 - Clarified that FH alignment is an arguable public claim, not a certified property.
 - Preserved the distinction between behavior-based conditions and field-of-use restrictions.
-- Preserved the explicit separation between source-available sharing and open source.
+- Preserved the explicit separation between source-available sharing and open source under the current OSD.
+- Clarified that FH seeks special treatment within the OSD, including a narrow §5 exception for publicly grounded advance exclusions of specific individuals or organizations under H3.
 - Added privacy, power asymmetry, uncertainty, and distribution of benefits and harms as first-class concerns.
 
 ## Legal note
