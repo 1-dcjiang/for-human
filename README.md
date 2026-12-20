@@ -1,110 +1,239 @@
 # FH-1.0 (Draft) — For Human
 
-**草稿 v0.3，未定稿，无徽章，不是法律意见。** 在真正懂许可证的人看过、且有另外几个项目独立采用过之前，不要据此做决策。
+**Proposed draft v0.4. Unfinished, unreviewed, no badge, no registry, no certification. This is not legal advice. Do not rely on this draft as the basis for legal, safety, or business decisions.**
 
-中文摘要：FH 想给「源码公开 + 带限制」的作品一个可判定的名字，与开源并行、不冒充开源。v0.3 把排除条件从「用途领域」改成「违反作品明文写明的规矩」，并给程序加了两根牙：公开排除台账、逾期不回应即恢复权利。徽章延后，本版只给自查清单。
-
----
+> For Human asks what it would mean for source-available works to serve humanity. Its starting commitments are human welfare, dignity, agency, and broadly shared public benefit. Rules and enforcement mechanisms are possible tools, not the goal.
 
 ## Status
 
-Draft v0.3. 无徽章，无登记处，无认证。三个 Open Problems 仍未完全关闭；P1 改成了新的切法但也只解决了一半，见下文。
+FH is an early-stage design framework and a request for criticism. It is not a license, a legal standard, an ethical certification, or a finished definition.
 
-## What this is
+Draft v0.4 deliberately reframes the project. Earlier drafts focused too heavily on exclusion procedures. Those procedures may be useful in some circumstances, but procedural compliance does not establish that a work benefits people.
 
-一个**类别**的提议：名字 + 一致性检验，用来描述那些源码公开、且限制“违反明文规矩”的作品。不是许可证。
+No author can make a work beneficial to humanity merely by attaching the FH name to it. An FH-related claim should remain open to evidence, disagreement, and revision.
 
-## What this is not
+## Why this exists
 
-- **不是开源，也不声称应该被算作开源。** 先弄清两道检验是分开的：OSD §5 管“人”（不得歧视任何个人或群体），§6 管“用途”（不得限制使用领域）。v0.2 的先验拒绝某个主体，违反的是**§5**；v0.3 不再按身份排除，§5 不再是障碍，**现在的障碍是 §6**——一条训练方无法满足的规矩，实质上仍是用途限制。
-- **不是伦理用途许可。** 那类条款绑定每个使用者的目的；这里绑定的是“是否遵守本文写明的规矩”。
-- **未认证。** 没有任何徽章或登记处。你自己写、自己查、自己声明。
+Publicly available source can support learning, inspection, reuse, and accountability. Public availability alone, however, does not show who benefits, who bears the risks, or whether foreseeable harms have been addressed.
 
-## Open Problems
+Authors sometimes add restrictions to publicly available works. Some restrictions target particular people or organizations; others limit fields of use. Calling a restriction “behavior-based” does not change its practical effect. FH aims to make these choices more explicit and open to challenge, rather than hiding them behind a new label.
 
-### P1 — F3 的新切法只解决了一半
+FH was prompted partly by discussions about identity-based exclusion, including `MITNC-1.0`, but its purpose is broader than responding to any one license, organization, or technology.
 
-v0.2 的问题是：若排除触发条件就是“拿去训练”，那它效果上就是用途限制，只是换了措辞。
+## What “For Human” means
 
-v0.3 改成：**不按领域排除，只按“违反本文写明的规矩”排除**——无视 TDM opt-out、删除署名、剥除许可、向已违规方再许可。这确实把“违规的人”和“某一类用途”分开了：授权先给所有人，条件是合规，不合规才终止。结构上相当于 GPLv3 §8（违约终止、可补救后恢复），而不是先验的群体排除。
+“For Human” means **for the benefit of people**. It does not mean “humans-only,” and it is not inherently anti-AI.
 
-**但只解决了一半，剩下的一半必须写清楚：**
+The people affected by a work may include those who never choose to use it. Benefits and harms may also be distributed unevenly. A statement that a work is “good for humanity” is therefore the beginning of an argument, not evidence that the argument has been won.
 
-如果“规矩”本身是“不得用于训练”，而训练这件事没有任何合规形态，那么“合规即不被排除”对想训练的主体就是空的——**效果仍然是用途限制**。换措辞不改结果。
+Good intentions, public source code, a TDM reservation, and an appeal procedure are not, by themselves, proof of human benefit.
 
-所以 F3 附带一条硬要求：条款必须**可被满足**。一个主体若无法以任何形式遵守某条规矩，那条规矩实质上是用途限制，许可方必须把它标为用途限制，不得标为行为排除。这条要求会让一部份想写“禁止训练”的人不舒服，但它是这个切法能否成立的前提。
+## What FH is
 
-**后果：** `MITNC-1.0` 是先验排除，因此不符合本类别。FH 描述的是将来某个版本的形状。
+FH currently consists of:
 
-### P2 — F4 需要一个不存在的中立方，但可以靠默认规则绕过去
+- a purpose-centered vocabulary for discussing source-available works;
+- a set of design commitments;
+- a Human Impact Statement for making claims and uncertainties visible;
+- optional implementation patterns that authors may adapt when appropriate; and
+- a list of unresolved problems that should not be hidden by a badge or checklist.
 
-作者既是当事人又是裁判。v0.3 用三条不依赖第三方的机制对冲：
+## What FH is not
 
-1. **公开排除台账。** 每一次排除都要写进仓库里的 `EXCLUSIONS.md`：谁、违反哪条、证据链接、通知日期、补救截止日、当前状态、恢复日期。不登记 = 未生效。
-2. **申诉走公开 issue。** 被排除方在仓库 issue 里提出，双方陈述均公开可阅。
-3. **逗期即输。** 作者超过 **14 天** 未回应申诉，排除自动暂停；超过 **30 天** 未处理，权利默认恢复。拖延不处理算对方赢。
+FH is not:
 
-这三条让“可争议”有了真实成本。立法上它们占不了位，但至少把“纸面程序”变成了“不做事就丢权利”。
+- an open-source definition or a request for special treatment within the Open Source Definition;
+- a license that grants or removes legal rights by itself;
+- a certification that a work is ethical, safe, or beneficial;
+- a substitute for technical safeguards, institutional governance, democratic decision-making, or professional legal advice; or
+- a claim that one author can decide what is good for everyone.
 
-**仍未解决：** 谁负审阅这 14 天的成本；作者长期不活跃时台账如何收敛；恶意申诉刷屏如何限流。
+## Design commitments
 
-### P3 — 自我认证
+These commitments are a basis for criticism and iteration, not a scoring system for moral worth.
 
-v0.3 直接取消徽章。第一版只提供**自查清单**，不提供任何可贴的标识。理由：自己写定义、自己发徽章、自己领徽章，不构成任何认证；提前发徽章只会把这个类别变成一种表态符号。等出现第二个独立采用者、且有人愿意维护一份外部清单时，再谈徽章。
+### H1 — Purpose before mechanism
 
-## Draft definition v0.3
+State the intended human benefit before choosing restrictions or enforcement tools. Identify the people and communities expected to benefit, including people who may be affected without using the work directly.
 
-| | 条件 | 要求 |
-|---|---|---|
-| F1 | 源码完整 | 完整对应源码，无门槛、无费用、无需注册 |
-| F2 | 向所有人授权 | 每个主体获得相同授权，含商用，不按身份做先验排除，不按领域限制 |
-| F3 | 只排除违规者 | 排除仅因某主体违反了作品明文写明的条款；条款必须可被满足（见 P1）；不合规终止授权，而非预先排除一类人 |
-| F4 | 程序 | 书面通知、90 天补救、公开排除台账、公开 issue 申诉、逾期即恢复（14/30 天） |
-| F5 | 机器可读 | TDM 保留声明用标准形式（EU DSM 4(3)、W3C TDMRep） |
+Every substantial restriction should have a stated relationship to that purpose. “Because the rules say so” is not a sufficient explanation.
 
-### F3 合格条款（示例）
+### H2 — Public inspectability
 
-可作为排除依据的典型条款：
+Publish the complete materials needed to inspect and modify the work, without fees, mandatory registration, or discretionary approval. If only part of a work is available, describe that limitation plainly.
 
-- 保留署名与许可文本，不得剥除；
-- 再分发时传递同等条款；
-- 不得向已知违规方再许可；
-- 遵守公开发布的机器可读 TDM 保留声明。
+Public inspectability supports scrutiny, but it does not guarantee accountability, safety, or shared benefit.
 
-**不可**作为排除依据的：国籍、民族、宗教、政治观点、性别、组织身份，以及任何无法被任何主体以任何形式满足的条款（除非该条款被明确标为用途限制）。
+### H3 — Equal starting access
 
-### 自查清单
+Do not maintain an advance exclusion list based on names, nationality, ethnicity, religion, political views, gender, organizational identity, or similar characteristics. Every person and organization should receive the same initial access and license offer.
 
-| # | 检查项 | 通过条件 |
-|---|---|---|
-| 1 | 源码完整 | 无需申请即可取得 |
-| 2 | 授权面向所有人 | 明确授予商用，无领域限制 |
-| 3 | 无身份排除 | 全文无人群/机构身份清单 |
-| 4 | 条款可满足 | 每条被当作排除依据的规矩都有合规形态 |
-| 5 | 书面通知 | 排除前必须发出并记录 |
-| 6 | 90 天补救 | 有明确期限与恢复条件 |
-| 7 | 公开台账 | `EXCLUSIONS.md` 存在且逐条记录 |
-| 8 | 公开申诉 | issue 路径写明 |
-| 9 | 逗期即恢复 | 14 / 30 天规则写进正文 |
-| 10 | 机器可读 | TDM 保留声明已发布 |
+A restriction that targets an identity must be recognized as an identity-based restriction. It cannot be made compatible with this commitment by changing its wording.
 
-## 一条写不掉的限制
+### H4 — Explicit, proportionate, and satisfiable limitations
 
-版权授权一旦给出则不可撤销。公开仓库等于向所有 clone 过的人分发过，任何限制只能约束**未来分发**，管不住已经拿到的副本。同理，已经训练进模型的内容无法“撤回”，所以 90 天补救期在训练场景里往往是空的。这两点不因为程序写得漂亮而改变。
+Any limitation should be written clearly, connected to the stated purpose, no broader than necessary, and possible to satisfy.
 
-## 与开源定义的关系
+If an entire field of use has no compliant form, disclose that the term is a field-of-use restriction. Do not describe it as a behavior-based exclusion merely because termination occurs after a violation.
 
-不寻求修改 OSD，也不主张 OSI 判断错了。§5 和 §6 是两道独立检验，值得分开说清：
+A restriction is not justified just because it is explicit. Its necessity, proportionality, side effects, and distribution of burdens remain open to criticism.
 
-- **§5 管人。** 一部排除特定主体的许可，违约的是 §5。
-- **§6 管用途。** 一部限制使用领域的许可，违约的是 §6。
+### H5 — Visible human impact
 
-本草案的演进恰好跨过了这两道：v0.2 栽在 §5，v0.3 不再按身份排除、§5 不再构成障碍，但若某条规矩训练方无法满足，它仍然栽在 §6。这也是为什么 F3 要求“条款必须可满足”——这是唯一能把问题从§6 拉回§5 两侧区间的办法，拉不回来就必须承认它是用途限制。
+Authors using FH as a design reference should publish a Human Impact Statement describing intended benefits, foreseeable harms, affected communities, uncertainties, and the reasons for any restrictions.
 
-无论落在哪一边，它都不是开源，也不应该是。Open source 的价值就在于可预期性，一个要求豁免于该可预期性的类别，不是对它的改良，而是另一个词。
+This statement is not an ethical certificate. It is evidence to inspect, question, and revise.
 
-## 意见征集
+### H6 — Contestability and accountable decisions
 
-本版先挂出来收意见，不急着定稿。值得争论的是 P1 剩下的一半、P2 的三个未解决项；名字、排版、徽章都不值得争。
+Where an author adopts restrictions or enforcement, affected parties should have a meaningful way to question decisions and seek correction or remedy when feasible.
 
-本仓库不构成法律意见。如与你的利益相关，请找懂你所在法域的人看。
+Notice, cure, appeal, restoration, and transparency may help, but their design should account for privacy, safety, language barriers, cost, inactive maintainers, harassment, and differences in resources. A public process is not automatically a fair process.
+
+### H7 — Humility and revision
+
+Document important disagreements, uncertainty, and changes. Do not convert self-assessment into a badge, registry, or claim of external validation.
+
+FH should make it easier to say “this part is unresolved” without treating that admission as failure.
+
+## Human Impact Statement
+
+An author may place this statement in `HUMAN_IMPACT.md` and link it prominently from the project README.
+
+The statement should answer, at a minimum:
+
+1. **Purpose:** What human need or public benefit is this work intended to serve?
+2. **Beneficiaries:** Who is expected to benefit, and how?
+3. **Affected non-users:** Who may be affected without choosing to use the work?
+4. **Distribution:** Who receives the benefits, and who bears the costs or risks?
+5. **Foreseeable harms:** What misuse, exclusion, surveillance, displacement, environmental cost, or other harm is reasonably foreseeable?
+6. **Limitations:** What restrictions exist, why are they considered necessary, and what less restrictive alternatives were considered?
+7. **Agency and remedy:** How can affected people question decisions, report harm, or seek correction?
+8. **Uncertainty and review:** What remains unknown, what evidence would change the author’s position, and when will this statement be reviewed?
+
+A short, honest statement is preferable to a comprehensive-looking statement with no supporting evidence.
+
+## Optional implementation mechanisms
+
+The following are tools to evaluate, not requirements for calling a project “For Human.” None of them proves human benefit, alone or in combination.
+
+| Mechanism | Possible value | Important limits and risks |
+| --- | --- | --- |
+| Actual license terms | State permissions and restrictions with legal precision | FH itself grants no rights; enforceability and interpretation vary by jurisdiction |
+| Machine-readable TDM reservation | Express a rights reservation in a standard form where applicable | It is not inherently pro-human, and its legal effect depends on context and law |
+| Notice and cure | Reduce surprise and allow correctable violations to be fixed | A cure period may not address irreversible harm |
+| Appeal and restoration | Correct mistakes and reduce arbitrary enforcement | Procedures can be gamed, costly, inaccessible, or controlled by the same author whose decision is challenged |
+| Public exclusion register | Make enforcement patterns visible | It may expose personal data, amplify accusations, enable harassment, or create defamation and safety risks |
+| Response or restoration deadlines | Reduce indefinite uncertainty | Deadlines may be arbitrary, difficult to maintain, or ineffective unless reflected in the actual license |
+
+`EXCLUSIONS.md` is retained as an **optional experimental template**, not as an FH requirement. Authors should not publish accusations or personal information merely to follow the template.
+
+## Relationship to open source and source-available works
+
+FH does not seek to redefine open source.
+
+The Open Source Definition addresses different questions in different clauses. OSD §5 concerns discrimination against persons or groups; OSD §6 concerns restriction of fields of endeavor. A license does not become open source because an identity restriction is relabeled as a behavioral condition, or because a use restriction is relabeled as a compliance rule.
+
+If a work’s actual terms are incompatible with the Open Source Definition, describe the work as **source-available**, not open source. When in doubt, state the restrictions plainly instead of relying on a category name.
+
+The reverse inference also matters: open-source status does not, by itself, prove that a particular application benefits humanity. FH’s human-impact questions remain separate from the open-source question.
+
+## What FH cannot solve
+
+FH cannot guarantee that:
+
+- a claimed benefit will materialize;
+- benefits and burdens will be distributed fairly;
+- public copies, derivatives, or previously granted rights can simply be recalled;
+- content incorporated into a trained model can be removed or its effects reversed;
+- a written appeal process will be fair in practice;
+- a restriction will be legally valid or enforceable; or
+- a license can substitute for technical, social, institutional, or democratic safeguards.
+
+The legal treatment of termination, revocation, cure, restoration, and previously obtained copies depends on the actual license and applicable law. FH does not resolve those questions.
+
+## Open problems
+
+### P1 — Who defines human benefit?
+
+Human welfare is plural and contested. A project may benefit one group while harming another. Impact statements can also become marketing documents.
+
+FH currently requires visibility and criticism rather than claiming to provide a universal answer. Whether this is enough remains unresolved.
+
+### P2 — When does a rule become a use restriction?
+
+If a rule has no compliant form for a particular field, it operates as a field-of-use restriction regardless of its wording. FH requires that effect to be disclosed.
+
+It remains difficult to evaluate necessity and proportionality without importing the author’s own moral assumptions.
+
+### P3 — Can accountability avoid creating new harms?
+
+Public proceedings can increase transparency while also exposing private information, encouraging harassment, or favoring well-resourced participants. Confidential processes can protect people while reducing scrutiny.
+
+FH does not currently offer a general solution to this trade-off.
+
+### P4 — How should independent review develop?
+
+Self-assessment is not certification. Badges and registries would be premature, but independent review also raises questions about governance, capture, workload, and access.
+
+FH should not introduce a badge until there is independent adoption and a credible group willing to maintain an external review process.
+
+### P5 — What evidence matters?
+
+There is no universal metric for human benefit. Different works require different evidence, and some harms may appear only after deployment.
+
+FH currently asks authors to state uncertainties and review conditions, but it does not prescribe a universal evaluation method.
+
+## Honesty checklist
+
+This checklist is for self-review. It is not a certification test.
+
+- Have I stated who is expected to benefit and who may be harmed?
+- Have I considered people affected without using the work?
+- Are all limitations explicit and possible to satisfy?
+- Have I acknowledged when a rule operates as a field-of-use restriction?
+- Have I avoided claiming that public source or procedure alone proves human benefit?
+- Can affected people question decisions without unreasonable cost or exposure?
+- Have I distinguished my own moral judgment from independently established facts?
+- Am I using “open source” only when the actual terms meet the Open Source Definition?
+- Have I stated what remains unknown and what would make me revise the project?
+
+## Using FH in a repository
+
+Do not claim that a project is “FH-certified.” There is no certification.
+
+A suitable experimental statement is:
+
+> This project uses For Human (draft) as a design reference for reflecting on human impact and source-available sharing. It is not FH-certified. FH is not an open-source license, and this statement is not evidence that the project benefits humanity.
+
+FH itself does not grant permissions or impose enforceable restrictions. Authors who need legal terms must use an actual license, ensure that they have the right to apply it, preserve third-party notices, and seek qualified advice where necessary.
+
+## Contributing
+
+Substantive criticism is more valuable than agreement at this stage.
+
+Useful contributions include:
+
+- identifying internal contradictions;
+- showing how a proposed mechanism could cause harm or be abused;
+- explaining whose perspective the framework overlooks;
+- comparing FH with existing public-interest, ethical-use, source-available, and open-source approaches;
+- proposing evidence that could support or weaken an impact claim; and
+- improving the separation between values, design principles, and legal mechanisms.
+
+Please use issues for contested questions and pull requests for concrete textual changes. Badges, visual identity, and promotional language are not current priorities.
+
+## Changes in proposed draft v0.4
+
+- Reframed FH around human welfare, dignity, agency, and public benefit.
+- Moved restrictions, TDM reservations, registers, and appeal procedures out of the core definition and into optional implementation mechanisms.
+- Replaced the previous compliance-style definition with design commitments.
+- Added the Human Impact Statement.
+- Clarified that FH alignment is an arguable public claim, not a certified property.
+- Preserved the distinction between behavior-based conditions and field-of-use restrictions.
+- Preserved the explicit separation between source-available sharing and open source.
+- Added privacy, power asymmetry, uncertainty, and distribution of benefits and harms as first-class concerns.
+
+## Legal note
+
+FH is an unfinished conceptual draft. It is not legal advice and does not create a legal relationship. Laws and their application vary by jurisdiction. Consult a qualified professional before relying on any licensing or enforcement mechanism described here.
