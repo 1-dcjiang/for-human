@@ -300,6 +300,12 @@ A suitable experimental statement is:
 
 > This project uses For Human (draft) as a design reference for reflecting on human impact and source-available sharing. It is not FH-certified. FH is not an open-source license, and this statement is not evidence that the project benefits humanity.
 
+Where the project also withholds rights from a named party, say so plainly and add the label. This is the statement a project that refuses a specific party can actually use, because it is the only kind that gives the decision a name:
+
+> This project uses **For Human (draft)** as a design reference. It is **not open source** and does not claim to be. Its exclusion of 〔named party〕 is an **author-declared exclusion** under FH H3b: the grounds are 〔the party's published policy〕 of 〔date〕, the review date is 〔date〕, and corrections go through public issues. It is not certified, not endorsed, and not a claim of consensus.
+
+That second statement is deliberately checkable rather than persuasive. A reader can verify three things without trusting the author: the cited document and its date, whether the license's scope matches the field named in that document, and whether the review date exists. A statement that fails any of the three should be treated as a claim, not as a label.
+
 FH itself does not grant permissions or impose enforceable restrictions. Authors who need legal terms must use an actual license, ensure that they have the right to apply it, preserve third-party notices, and seek qualified advice where necessary.
 
 ## Contributing
@@ -327,6 +333,7 @@ Please use issues for contested questions and pull requests for concrete textual
 - Replaced the earlier worked example (which recorded a failing verdict) with the declaration, keeping its requirement-by-requirement assessment.
 - Rewrote P7 around the risk that declaring quietly replaces recognizing.
 - Added an “advance exclusions” item to the Human Impact Statement and a row for H3/H3b exclusions to the mechanisms table.
+- Reworked the sample statement in “Using FH in a repository” so that a project with a declared exclusion has a name to claim, with three things a reader can check.
 
 ## Changes in proposed draft v0.4
 
