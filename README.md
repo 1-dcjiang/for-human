@@ -1,16 +1,22 @@
 # FH-1.0 (Draft) — For Human
 
-**Proposed draft v0.5. Unfinished, unreviewed, no badge, no registry, no certification. This is not legal advice. Do not rely on this draft as the basis for legal, safety, or business decisions.**
+**Proposed draft v0.6. Unfinished, unreviewed, no badge, no registry, no certification. This is not legal advice.**
 
-> For Human asks when the demands of human progress might justify special treatment within the Open Source Definition. Its starting commitments are human welfare, dignity, agency, and broadly shared public benefit. Advance exclusions and use restrictions are possible exceptions to evaluate under strict conditions, not the goal.
+## In one screen
+
+- **What this is.** A draft proposal asking whether the Open Source Definition should ever grant narrow special treatment to a work that can show a human-benefit purpose.
+- **What it is not.** Not a license. Not a certification, badge, registry, or institutional finding. Not legal advice.
+- **What it asks for.** A narrow §5 exception for advance exclusion of specifically named parties on independently established grounds, and a narrow §6 exception for proportionate field restrictions backed by a published impact statement. Both reviewable, neither self-executing.
+- **What it does not ask for.** No exclusion by nationality, ethnicity, religion, political views, gender, or similar classes. No relabeling of an identity restriction as a behavioral condition.
+- **Three tracks.** recognized (H3): outside findings, review date. declared (H3b): the author's reasoning, review date. special condition (H3c): in force with no scheduled end — the easiest of the three to abuse, and this draft does not use it on its own behalf.
+- **Where concrete exclusions live.** Not in this repository. This repository holds the framework and an empty template. An actual exclusion belongs to a specific work's license and that work's own register.
+- **Status.** Unreviewed draft. No adoption, no permission to use the name. Criticism welcome as issues.
 
 ## Status
 
 FH is an early-stage reform proposal and design framework, and a request for criticism. It is not a license, a legal standard, an ethical certification, or a finished definition.
 
-Draft v0.4 deliberately reframes the project. Earlier drafts focused too heavily on exclusion procedures. Those procedures may be useful in some circumstances, but procedural compliance does not establish that a work benefits people.
-
-Draft v0.5 names the party this draft excludes — Anthropic, PBC — and puts it under a **special condition**: excluded now, with an end date shown as **TBD** and the termination clause **not triggered**. The exclusion may change in future by published amendment. It is not called permanent, and it is not called recognized.
+From v0.6 this repository holds **the framework only**. It names no excluded party. A previous draft stated a concrete exclusion in this file; that was a mistake of sequencing, for reasons set out in H3c, and the exclusion now belongs to the work whose license contains it, recorded in that work's own register.
 
 No author can make a work beneficial to humanity merely by attaching the FH name to it. An FH-related claim should remain open to evidence, disagreement, and revision.
 
@@ -34,10 +40,8 @@ Good intentions, public source code, a TDM reservation, and an appeal procedure 
 
 ## What FH is
 
-FH currently consists of:
-
 - a proposal for narrowly defined human-benefit exceptions within the OSD, including limited advance exclusions under H3;
-- three exclusion tracks — recognized (H3), declared (H3b), and special condition (H3c) — and one exclusion of its own on the third track;
+- three exclusion tracks — recognized (H3), declared (H3b), special condition (H3c) — defined here, applied nowhere here;
 - a purpose-centered vocabulary for discussing source-available works;
 - a set of design commitments;
 - a Human Impact Statement for making claims and uncertainties visible;
@@ -46,9 +50,7 @@ FH currently consists of:
 
 ## What FH is not
 
-FH is not:
-
-- a claim that the current Open Source Definition already provides special treatment for human-benefit claims;
+- a claim that the current OSD already provides special treatment for human-benefit claims;
 - a license that grants or removes legal rights by itself;
 - a certification that a work is ethical, safe, or beneficial;
 - a finding by any institution, and no determination it states should be cited as one;
@@ -88,7 +90,7 @@ No person or organization is inherently or permanently “recognized” as an ex
 
 An advance exclusion remains an identity-based exclusion even when its justification is based on conduct. The evidence changes its justification, not its classification.
 
-H3 defines the **recognized track**, which requires an evidentiary record outside the author, including the review requirement. FH permits two weaker instruments, the **declared exclusion** (H3b) and the **special condition** (H3c). Authors must say which track they are on. The three are not interchangeable.
+H3 defines the **recognized track**. FH permits two weaker instruments, the **declared exclusion** (H3b) and the **special condition** (H3c). Authors must say which track they are on. The three are not interchangeable.
 
 ### H3b — Declared exclusions
 
@@ -98,7 +100,7 @@ A declared exclusion must:
 
 - name a specific individual or organization and define a bounded scope;
 - state the concrete conduct, with sources and dates, and why the conduct meets the human-progress ground in H3;
-- satisfy the necessity and proportionality test as an argued position, not as a proven one, and say so;
+- satisfy the necessity and proportionality test as an argued position, not a proven one, and say so;
 - carry a review date and a correction route;
 - be labeled “author-declared exclusion” wherever it appears, and never presented as consensus, institutional finding, or certification; and
 - leave the work source-available: a declared exclusion does not make a license open source and cannot be cited as an OSD exception by anyone.
@@ -110,24 +112,28 @@ An author may also place a named party under a **special condition**: an exclusi
 A special condition must:
 
 - be labeled “special-condition exclusion (end date TBD)” wherever it appears;
-- name the party and a bounded scope;
+- name the party and a bounded scope, and say whether the party's products are covered and whether the products' end users are;
 - state the conduct it rests on, with sources and dates;
 - state that **no automatic expiry is in effect** and that the exclusion ends only if the author publishes a date or withdraws it; and
 - leave the work source-available, and claim no open-source status.
 
-A special condition is neither permanent by declaration nor conditional by construction. It is an exclusion whose clock has not been started. Two consequences follow, and both belong in the text rather than in a footnote:
+A special condition is neither permanent by declaration nor conditional by construction. It is an exclusion whose clock has not been started. Two consequences follow, and both belong in the text rather than in a footnote: nothing in it will end it on its own, and nothing in it promises that it will not end.
 
-- nothing in it will end it on its own; and
-- nothing in it promises that it will not end — the end is a later decision, published when taken.
+**This track is the weakest thing in this document, by construction.** With no date there is nothing to check, and with no schedule the proportionality test in H3 cannot be run at all — so what remains, stripped of ceremony, is a channel through which the author can name a party at will and cannot be contradicted on when it ends. No labeling fixes that; it only discloses it.
 
-Because there is no date, H3's proportionality requirement cannot be tested here, and this track does not claim to meet it.
+Two consequences are therefore required of anyone using H3c, and both are about timing rather than wording:
+
+1. **Publish the rule before the party.** A framework and its first exclusion target issued together invite the reading that the rule was reverse-engineered from the target — and a reader who suspects that is not being unfair, because the text provides no way to tell otherwise.
+2. **Keep the register with the license, not with the framework.** The framework defines the track; the work's own repository records who is on it, on what grounds, with what scope, and what the end status is. A framework that carries a party's name cannot later be read as neutral.
+
+This draft follows both: it defines H3c and uses it nowhere. An actual exclusion under it belongs to a specific work's license and register.
 
 | | Recognized (H3) | Declared (H3b) | Special condition (H3c) |
 | --- | --- | --- | --- |
 | Grounds | Findings by independent institutions | The author's published reasoning | The author's published reasoning |
-| End | Review date; withdrawn when grounds lapse | Review date; withdrawn when grounds lapse | **TBD; not triggered** |
+| End | Review date; withdrawn when grounds lapse | Review date; withdrawn when grounds lapse | TBD; not triggered |
 | Required label | “publicly recognized identity-based exclusion” | “author-declared exclusion” | “special-condition exclusion (end date TBD)” |
-| What others can check | The record | Sources, scope, review date | Sources and scope; the end is a decision not yet made |
+| What others can check | The record | Sources, scope, review date | Sources and scope only; the end is a decision not yet made |
 | Effect on open-source status | None until the OSD changes | None | None |
 
 ### H4 — Explicit, proportionate, and satisfiable limitations
@@ -150,34 +156,13 @@ Where an author adopts restrictions or enforcement, affected parties should have
 
 Notice, cure, appeal, restoration, and transparency may help, but their design should account for privacy, safety, language barriers, cost, inactive maintainers, harassment, and differences in resources. A public process is not automatically a fair process.
 
-A special condition cannot offer restoration on any schedule, because it has no schedule. It can offer a place to object. Authors using H3c should say that plainly rather than pointing at an issue tracker as if it were a remedy.
+A special condition cannot offer restoration on any schedule, because it has no schedule. It can offer a place to object, and that should be said plainly rather than pointed at an issue tracker as if it were a remedy.
 
 ### H7 — Humility and revision
 
-Document important disagreements, uncertainty, and changes. Do not convert self-assessment into a badge, registry, or claim of external validation.
+Document important disagreements, uncertainty, and changes. Do not convert self-assessment into a badge, registry, or claim of external validation. If a framework's first application is the author's own dispute, say so — the sequencing is what makes the framework suspect.
 
 FH should make it easier to say “this part is unresolved” without treating that admission as failure.
-
-## Excluded party: Anthropic, PBC (special condition, end date TBD)
-
-Stated plainly: **Anthropic, PBC — the company that makes Claude — is excluded now, under a special condition.** Works that adopt FH should treat it the same way.
-
-- **End date: TBD.** No date has been set, and the termination clause is **not triggered**.
-- **May change.** The condition is not permanent by declaration. It can be revised, dated, or withdrawn by a published amendment to this document, and such a change belongs in the changelog.
-- **Not recognized.** No institutional record supports this, and none is claimed.
-- **Identity-based.** The label states that, because the scope is a party rather than an act.
-
-**The conduct it rests on.** On 2026-12-18, Anthropic announced ([*Expanding our safeguards on AI research*](https://www.anthropic.com/news/expanding-safeguards-ai-research)) that, starting with its next Opus model, it will block public users from conducting LLM pretraining research — pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes — and cap released models' AI R&D capabilities, while keeping its own internal research models uncapped.
-
-**The author's stated view, recorded as a view.** The position this draft takes is that the company has placed itself against the people this project is written for: it restricts public research while keeping the same research for itself, and has done so openly enough that it can be cited rather than alleged. That is a judgment, not a finding, and it is the reason a special condition is used here rather than a conditional exclusion with a date.
-
-**Why no date.** A date picked today would be invented. Setting 2027-06-30 would imply a prediction about the company that the author does not have; setting none would leave the question open, which is the accurate state. A special condition is how the text says “in force, not scheduled” without pretending either certainty.
-
-**Scope.** Anthropic, PBC; its affiliates; and its crawlers, training, post-training, reinforcement-learning, distillation, and evaluation pipelines, and its products. Not its employees acting as private individuals, not its customers or users, not other labs, and not any other organization merely because it interacts with Anthropic.
-
-**Label and its cost.** This is a special-condition exclusion under H3c, end date TBD. The costs: there is no date to check, so a reader can verify the sources and the scope and cannot verify an end that has not been decided; proportionality is not claimed; and if the author never revisits it, “TBD” will function as permanent without ever having said so.
-
-**What a reader should hold against this.** If the announcement is reversed and this section still stands unchanged, the section is no longer about conduct — it is about the party, and the text should say so. If the same reasoning would exclude many other labs, the condition was never narrow. If no amendment ever appears, the TBD is an evasion, and should be read as one.
 
 ## Human Impact Statement
 
@@ -193,13 +178,13 @@ The statement should answer, at a minimum:
 6. **Limitations:** What restrictions exist, why are they considered necessary, and what less restrictive alternatives were considered?
 7. **Agency and remedy:** How can affected people question decisions, report harm, or seek correction?
 8. **Uncertainty and review:** What remains unknown, what evidence would change the author’s position, and when will this statement be reviewed?
-9. **Advance exclusions (if any):** Which specific parties are excluded, on which track — recognized, declared, or special condition — with what sources, scope, and (where applicable) review date or end status.
+9. **Advance exclusions (if any):** Which specific parties are excluded, on which track, with what sources, scope, and — where applicable — review date or end status. Point to the register; do not duplicate it.
 
 A short, honest statement is preferable to a comprehensive-looking statement with no supporting evidence.
 
 ## Optional implementation mechanisms
 
-The following are tools to evaluate, not requirements for calling a project “For Human.” None of them proves human benefit, alone or in combination.
+These are tools to evaluate, not requirements for calling a project “For Human.” None of them proves human benefit, alone or in combination.
 
 | Mechanism | Possible value | Important limits and risks |
 | --- | --- | --- |
@@ -211,11 +196,11 @@ The following are tools to evaluate, not requirements for calling a project “F
 | Public exclusion register | Make advance exclusions and enforcement patterns visible | It may expose personal data, amplify accusations, enable harassment, or create defamation and safety risks |
 | Response or restoration deadlines | Reduce indefinite uncertainty | Deadlines may be arbitrary, difficult to maintain, or ineffective unless reflected in the actual license |
 
-`EXCLUSIONS.md` is retained as an **optional experimental template**, not as an FH requirement. Authors should not publish accusations or personal information merely to follow the template.
+`EXCLUSIONS.md` in this repository is an **empty template**: it shows the fields an entry needs and contains no entry.
 
 ## Relationship to the Open Source Definition
 
-FH **does seek special treatment within the Open Source Definition**. Specifically, it asks whether the OSD should recognize a narrowly defined and reviewable exception for restrictions that can be shown to serve a human-benefit purpose. That is a deliberate reform position, not an attempt to disguise a source-available license as open source under the OSD as it stands today.
+FH **does seek special treatment within the Open Source Definition**. It asks whether the OSD should recognize a narrowly defined and reviewable exception for restrictions that can be shown to serve a human-benefit purpose. That is a deliberate reform position, not an attempt to disguise a source-available license as open source under the OSD as it stands today.
 
 The current OSD addresses different questions in different clauses. OSD §5 concerns discrimination against persons or groups; OSD §6 concerns restriction of fields of endeavor. A license does not become open source merely because an identity restriction is relabeled as a behavioral condition, or because a use restriction is relabeled as a compliance rule.
 
@@ -223,9 +208,9 @@ Unless and until the OSD is formally changed, a work whose actual terms are inco
 
 The request concerns both §5 and §6. Under §5, FH seeks only the narrow advance-exclusion exception defined in H3 for specifically identified individuals or organizations with publicly recognized grounds. It does not seek permission to exclude nationalities, ethnicities, religions, political groups, genders, or other broad classes of people. Under §6, FH asks whether a field-of-use restriction could qualify when it satisfies H4 and is supported by the Human Impact Statement. Neither exception is self-executing, and neither follows merely from invoking humanity or progress.
 
-None of this converts a declared exclusion or a special condition into a recognized one. `MITNC-1.0` remains source-available under the OSD as it stands, and FH does not claim otherwise. This repository is itself licensed under `MITNC-1.0`; see `LICENSE`.
+None of this converts a declared exclusion or a special condition into a recognized one. `MITNC-1.0` remains source-available under the OSD as it stands, and FH does not claim otherwise.
 
-Open-source status does not, by itself, prove that a particular application benefits humanity. Conversely, a human-benefit claim does not, by itself, prove that an exception to the OSD is justified. FH exists to examine what evidence, limits, review, and accountability such an exception would require.
+**A note on this repository's own license.** This repository is licensed under `MITNC-1.0`, and that license contains an advance exclusion of a named party. The exclusion lives in `LICENSE` and in that license's own register; it is not stated in this framework, and nothing here should be read as endorsing, adopting, or assessing it. If that reads as a tension, it is one: a neutral framework published under a non-neutral license is exactly the situation this draft is about, and the honest description is that the framework describes a track, while the license uses it.
 
 ## What FH cannot solve
 
@@ -279,16 +264,11 @@ Public recognition can be manipulated by states, platforms, concentrated media o
 
 FH still needs a more precise method for evaluating source independence, material disagreement, the quality of public findings, and the point at which recognition has decayed or must be withdrawn. Until then, “publicly recognized” remains an evidentiary threshold to argue about, not a status that an author can simply announce.
 
-FH's own exclusion of Anthropic, PBC is neither recognized nor reviewable on a schedule: it is a special condition with an end date of TBD. The recognized track is untouched by it.
+### P7 — Is an undated exclusion a decision or a deferral?
 
-### P7 — Is “TBD” a decision or a deferral?
+A special condition keeps conduct-based grounds and leaves the end unresolved. Two readings are honest and both apply: it is a deferral, and the deferral is the accurate state of the author's knowledge; or it is a decision wearing a date-shaped blank, and if nothing ever fills it, the blank was the decision.
 
-A special condition keeps its conduct-based grounds and also keeps the question of an end unresolved. Two readings are honest and both apply:
-
-- it is a deferral, and the deferral is the accurate state of the author's knowledge;
-- it is a decision wearing a date-shaped blank, and if nothing ever fills it, the blank was the decision.
-
-FH offers no test that distinguishes the two from outside. The only evidence will be whether an amendment ever appears, and whether this text records it when one does.
+FH offers no test that distinguishes the two from outside — which is why it requires the rule and the party to be published separately. Separation does not resolve the question, but it at least makes the order of events checkable: a rule that existed before its target is weak evidence, and a rule that appeared with its target is no evidence at all.
 
 ## Honesty checklist
 
@@ -296,7 +276,7 @@ This checklist is for self-review. It is not a certification test.
 
 - Have I stated who is expected to benefit and who may be harmed?
 - For every advance exclusion, have I said which track it is on — recognized, declared, or special condition?
-- If a special condition, have I said plainly that the end is TBD and not triggered?
+- If a special condition, have I said plainly that the end is TBD, not triggered, and whether a party's products and their end users are covered?
 - Have I avoided calling a declaration, a permanence, or a TBD a consensus?
 - Have I avoided treating popularity, repetition, or accusations as public recognition?
 - Have I considered people affected without using the work?
@@ -305,6 +285,7 @@ This checklist is for self-review. It is not a certification test.
 - Have I avoided claiming that public source or procedure alone proves human benefit?
 - Can affected people question decisions without unreasonable cost or exposure?
 - Have I distinguished my own moral judgment from independently established facts?
+- Did my framework exist before the party it excludes, or did it appear alongside?
 - Am I using “open source” only when the actual terms meet the Open Source Definition?
 - Have I stated what remains unknown and what would make me revise the project?
 
@@ -318,11 +299,11 @@ A specimen, with no exclusion:
 
 > This project uses For Human (draft) as a design reference for reflecting on human impact and source-available sharing. It is not FH-certified. FH is not an open-source license, and this statement is not evidence that the project benefits humanity.
 
-A specimen, where the project also withholds rights from a named party:
+A specimen, where the project withholds rights from a named party:
 
-> This project uses **For Human (draft)** as a design reference. It is **not open source** and does not claim to be. Its exclusion of 〔named party〕 is a **special-condition exclusion** under FH H3c: the grounds are 〔the party's published policy〕 of 〔date〕, and the end date is TBD — not scheduled, not triggered. It is not certified, not endorsed, and not a claim of consensus.
+> This project uses **For Human (draft)** as a design reference. It is **not open source** and does not claim to be. Its exclusion of 〔named party〕 is a **special-condition exclusion** under FH H3c: the grounds are 〔document, date〕, its end date is TBD — not scheduled, not triggered — and the products-versus-users boundary is stated in the register. It is not certified, not endorsed, and not a claim of consensus.
 
-What such a statement would have to be checkable against, if one were ever made: the cited document and its date, and whether the license's scope matches the field named in that document. The end date cannot be checked because it does not exist yet; a statement that cannot be checked on its scope is a claim with a label attached, not a label.
+What such a statement would have to be checkable against, if one were ever made: the cited document and its date, whether the license's scope matches the field named in it, and the register entry that fixes what “the party” covers. The end date cannot be checked because it does not exist yet.
 
 Publishing a specimen is not an offer to license the name to anyone. Whether the name should be available for use at all — on what terms, and who may verify it — is one of the questions this draft asks, not one it has settled.
 
@@ -332,28 +313,27 @@ FH itself does not grant permissions or impose enforceable restrictions. Authors
 
 Substantive criticism is more valuable than agreement at this stage.
 
-Useful contributions include:
+Useful contributions include: identifying internal contradictions; showing how a mechanism could cause harm or be abused; explaining whose perspective the framework overlooks; comparing FH with existing public-interest, ethical-use, source-available, and open-source approaches; proposing evidence that could support or weaken an impact claim; and improving the separation between values, design principles, and legal mechanisms.
 
-- identifying internal contradictions;
-- showing how a proposed mechanism could cause harm or be abused;
-- explaining whose perspective the framework overlooks;
-- comparing FH with existing public-interest, ethical-use, source-available, and open-source approaches;
-- proposing evidence that could support or weaken an impact claim; and
-- improving the separation between values, design principles, and legal mechanisms.
+Please use issues for contested questions and pull requests for concrete textual changes. Objections to any particular exclusion belong with the work that made it, in that work's register. Badges, visual identity, and promotional language are not current priorities.
 
-Disagreement with the exclusion in this document is welcome as an issue. The most useful form it can take is specific: which track is disputed, and on what evidence.
+## Changes in proposed draft v0.6
 
-Please use issues for contested questions and pull requests for concrete textual changes. Badges, visual identity, and promotional language are not current priorities.
+- **Split the framework from the exclusion.** Removed the named excluded party from this file. The framework now defines H3, H3b, and H3c and applies none of them; a concrete exclusion belongs to a specific work's license and that work's own register.
+- Added a one-screen summary at the top.
+- Stated H3c's structural weakness plainly: no date means nothing to check, so proportionality cannot be tested and what is left is a channel to name a party at will.
+- Required two things of anyone using H3c, both about timing: publish the rule before the party, and keep the register with the license rather than the framework.
+- Required a scope statement covering whether a party's products are included and whether their end users are.
+- Restored `EXCLUSIONS.md` here to an empty template.
+- Added a note that this repository's own license contains an advance exclusion, so the framework and the license it ships under are not neutral in the same way.
+- Rewrote P7 around whether an undated exclusion is a decision or a deferral, and what separation can and cannot prove about it.
 
 ## Changes in proposed draft v0.5
 
-- Added H3b and H3c: declared exclusions end with their grounds; special conditions have an end date of TBD and no automatic expiry.
-- Placed Anthropic, PBC under a special condition: excluded now, end date TBD, termination clause not triggered, revisable by published amendment.
-- Removed the earlier 2027-06-30 review date, and removed the interim “permanent” wording, because neither matched the position: in force now, end undecided.
-- Recorded the costs of a TBD end: nothing to check, proportionality not claimed, and a blank that becomes permanent by inertia if never filled.
-- Rewrote P7 around the question “TBD: deferral or decision?”
-- Added an “advance exclusions” item to the Human Impact Statement and a row for H3/H3b/H3c to the mechanisms table.
-- Reframed the sample statement as a specimen of the proposal rather than an offer of use; the draft grants no permission to use the FH name.
+- Added H3b and H3c as weaker instruments alongside the recognized track, with required labels and the rule that the three are not interchangeable.
+- Added the requirement that a special condition disclose the absence of any end date.
+- Added the “advance exclusions” item to the Human Impact Statement and a row for H3 / H3b / H3c to the mechanisms table.
+- Reframed the sample statement as a specimen of the proposal rather than an offer of use.
 
 ## Changes in proposed draft v0.4
 
@@ -362,8 +342,7 @@ Please use issues for contested questions and pull requests for concrete textual
 - Replaced the previous compliance-style definition with design commitments.
 - Added the Human Impact Statement.
 - Clarified that FH alignment is an arguable public claim, not a certified property.
-- Preserved the distinction between behavior-based conditions and field-of-use restrictions.
-- Preserved the explicit separation between source-available sharing and open source under the current OSD.
+- Preserved the distinction between behavior-based conditions and field-of-use restrictions, and the separation between source-available sharing and open source under the current OSD.
 - Clarified that FH seeks special treatment within the OSD, including a narrow §5 exception for publicly grounded advance exclusions of specific individuals or organizations under H3.
 - Added privacy, power asymmetry, uncertainty, and distribution of benefits and harms as first-class concerns.
 
