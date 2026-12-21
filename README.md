@@ -1,6 +1,6 @@
 # FH-1.0 (Draft) — For Human
 
-**Proposed draft v0.6. Unfinished, unreviewed, no badge, no registry, no certification. This is not legal advice.**
+**Proposed draft v0.6.1. Unfinished, unreviewed, no badge, no registry, no certification. This is not legal advice.**
 
 ## In one screen
 
@@ -9,14 +9,14 @@
 - **What it asks for.** A narrow §5 exception for advance exclusion of specifically named parties on independently established grounds, and a narrow §6 exception for proportionate field restrictions backed by a published impact statement. Both reviewable, neither self-executing.
 - **What it does not ask for.** No exclusion by nationality, ethnicity, religion, political views, gender, or similar classes. No relabeling of an identity restriction as a behavioral condition.
 - **Three tracks.** recognized (H3): outside findings, review date. declared (H3b): the author's reasoning, review date. special condition (H3c): in force with no scheduled end — the easiest of the three to abuse, and this draft does not use it on its own behalf.
-- **Where concrete exclusions live.** Not in this repository. This repository holds the framework and an empty template. An actual exclusion belongs to a specific work's license and that work's own register.
+- **Where concrete exclusions live.** The normative text names no party. Case studies in `CASE-*.md` apply a track to a real party and are labeled as cases. The operative record belongs to the license that contains the exclusion.
 - **Status.** Unreviewed draft. No adoption, no permission to use the name. Criticism welcome as issues.
 
 ## Status
 
 FH is an early-stage reform proposal and design framework, and a request for criticism. It is not a license, a legal standard, an ethical certification, or a finished definition.
 
-From v0.6 this repository holds **the framework only**. It names no excluded party. A previous draft stated a concrete exclusion in this file; that was a mistake of sequencing, for reasons set out in H3c, and the exclusion now belongs to the work whose license contains it, recorded in that work's own register.
+From v0.6 this repository holds **the framework**, and the framework names no excluded party. A previous draft stated a concrete exclusion in this file; that was a mistake of sequencing, for reasons set out in H3c. The party now appears here only as a case study in a separate file, published after the framework, and the exclusion itself belongs to the work whose license contains it.
 
 No author can make a work beneficial to humanity merely by attaching the FH name to it. An FH-related claim should remain open to evidence, disagreement, and revision.
 
@@ -41,7 +41,8 @@ Good intentions, public source code, a TDM reservation, and an appeal procedure 
 ## What FH is
 
 - a proposal for narrowly defined human-benefit exceptions within the OSD, including limited advance exclusions under H3;
-- three exclusion tracks — recognized (H3), declared (H3b), special condition (H3c) — defined here, applied nowhere here;
+- three exclusion tracks — recognized (H3), declared (H3b), special condition (H3c) — defined here, applied nowhere in the normative text;
+- case studies that apply a track to a real party, in `CASE-*.md`;
 - a purpose-centered vocabulary for discussing source-available works;
 - a set of design commitments;
 - a Human Impact Statement for making claims and uncertainties visible;
@@ -124,9 +125,9 @@ A special condition is neither permanent by declaration nor conditional by const
 Two consequences are therefore required of anyone using H3c, and both are about timing rather than wording:
 
 1. **Publish the rule before the party.** A framework and its first exclusion target issued together invite the reading that the rule was reverse-engineered from the target — and a reader who suspects that is not being unfair, because the text provides no way to tell otherwise.
-2. **Keep the register with the license, not with the framework.** The framework defines the track; the work's own repository records who is on it, on what grounds, with what scope, and what the end status is. A framework that carries a party's name cannot later be read as neutral.
+2. **Keep the register with the license, not with the framework.** The framework defines the track; the work's own repository records who is on it, on what grounds, with what scope, and what the end status is. A framework that carries a party's name in its normative text cannot later be read as neutral.
 
-This draft follows both: it defines H3c and uses it nowhere. An actual exclusion under it belongs to a specific work's license and register.
+This draft follows both: its normative text uses H3c nowhere, and the one case it records is kept in a separate file, labeled as a case, and published after the framework.
 
 | | Recognized (H3) | Declared (H3b) | Special condition (H3c) |
 | --- | --- | --- | --- |
@@ -198,6 +199,16 @@ These are tools to evaluate, not requirements for calling a project “For Human
 
 `EXCLUSIONS.md` in this repository is an **empty template**: it shows the fields an entry needs and contains no entry.
 
+## Special cases
+
+A case study applies a track to a real party so that the track can be examined against something concrete rather than asserted. Cases live in `CASE-*.md`, are labeled as cases, and are not normative text.
+
+- [`CASE-001-anthropic.md`](CASE-001-anthropic.md) — Anthropic, PBC under H3c: end date TBD, termination not triggered, the boundary between the company, its products, and those products' end users stated line by line, and the conditions that would falsify the case.
+
+Why a case at all, given H3c's own recommendation to separate rule from party: a track that never touches its hardest case is untested advertisement. The separation required here is narrower — rule before party, case in a separate file, case labeled as a case. That is weaker than not naming a party at all, and a reader is entitled to treat it as weaker. Sequence is checkable; motive is not.
+
+The operative record of any actual exclusion belongs to the license that contains it. This repository defines tracks; it does not bind licensees.
+
 ## Relationship to the Open Source Definition
 
 FH **does seek special treatment within the Open Source Definition**. It asks whether the OSD should recognize a narrowly defined and reviewable exception for restrictions that can be shown to serve a human-benefit purpose. That is a deliberate reform position, not an attempt to disguise a source-available license as open source under the OSD as it stands today.
@@ -210,7 +221,7 @@ The request concerns both §5 and §6. Under §5, FH seeks only the narrow advan
 
 None of this converts a declared exclusion or a special condition into a recognized one. `MITNC-1.0` remains source-available under the OSD as it stands, and FH does not claim otherwise.
 
-**A note on this repository's own license.** This repository is licensed under `MITNC-1.0`, and that license contains an advance exclusion of a named party. The exclusion lives in `LICENSE` and in that license's own register; it is not stated in this framework, and nothing here should be read as endorsing, adopting, or assessing it. If that reads as a tension, it is one: a neutral framework published under a non-neutral license is exactly the situation this draft is about, and the honest description is that the framework describes a track, while the license uses it.
+**A note on this repository's own license.** This repository is licensed under `MITNC-1.0`, and that license contains an advance exclusion of a named party. The exclusion lives in `LICENSE` and in that license's own register; it is not stated in this framework's normative text. If that reads as a tension, it is one: a neutral framework published under a non-neutral license is exactly the situation this draft is about, and the honest description is that the framework describes a track while the license uses it.
 
 ## What FH cannot solve
 
@@ -317,16 +328,22 @@ Useful contributions include: identifying internal contradictions; showing how a
 
 Please use issues for contested questions and pull requests for concrete textual changes. Objections to any particular exclusion belong with the work that made it, in that work's register. Badges, visual identity, and promotional language are not current priorities.
 
+## Changes in proposed draft v0.6.1
+
+- Added `CASE-001-anthropic.md`: Anthropic, PBC recorded as a **case study** under H3c rather than as this draft's own exclusion, in a separate file, after the framework, with the scope boundary and the falsification conditions stated.
+- Added a “Special cases” section that says why a case exists at all and why this separation is weaker than naming no party — sequence is checkable, motive is not.
+- Stated that the operative record of an exclusion belongs to the license, not to this repository.
+
 ## Changes in proposed draft v0.6
 
-- **Split the framework from the exclusion.** Removed the named excluded party from this file. The framework now defines H3, H3b, and H3c and applies none of them; a concrete exclusion belongs to a specific work's license and that work's own register.
+- **Split the framework from the exclusion.** Removed the named excluded party from the normative text; a concrete exclusion belongs to a specific work's license and that work's own register.
 - Added a one-screen summary at the top.
 - Stated H3c's structural weakness plainly: no date means nothing to check, so proportionality cannot be tested and what is left is a channel to name a party at will.
 - Required two things of anyone using H3c, both about timing: publish the rule before the party, and keep the register with the license rather than the framework.
 - Required a scope statement covering whether a party's products are included and whether their end users are.
 - Restored `EXCLUSIONS.md` here to an empty template.
 - Added a note that this repository's own license contains an advance exclusion, so the framework and the license it ships under are not neutral in the same way.
-- Rewrote P7 around whether an undated exclusion is a decision or a deferral, and what separation can and cannot prove about it.
+- Rewrote P7 around whether an undated exclusion is a decision or a deferral.
 
 ## Changes in proposed draft v0.5
 
