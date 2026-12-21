@@ -292,19 +292,23 @@ This checklist is for self-review. It is not a certification test.
 - Am I using “open source” only when the actual terms meet the Open Source Definition?
 - Have I stated what remains unknown and what would make me revise the project?
 
-## Using FH in a repository
+## The proposed statement (a specimen, not permission to use it)
 
 Do not claim that a project is “FH-certified.” There is no certification.
 
-A suitable experimental statement is:
+This section records what a statement would look like **if** this proposal were ever adopted. It is a specimen, not an invitation: this draft grants no permission to use the FH name, does not license it, and no project should describe itself with it while the draft is unsettled and before someone independent adopts it first.
+
+A specimen, with no exclusion:
 
 > This project uses For Human (draft) as a design reference for reflecting on human impact and source-available sharing. It is not FH-certified. FH is not an open-source license, and this statement is not evidence that the project benefits humanity.
 
-Where the project also withholds rights from a named party, say so plainly and add the label. This is the statement a project that refuses a specific party can actually use, because it is the only kind that gives the decision a name:
+A specimen, where the project also withholds rights from a named party:
 
 > This project uses **For Human (draft)** as a design reference. It is **not open source** and does not claim to be. Its exclusion of 〔named party〕 is an **author-declared exclusion** under FH H3b: the grounds are 〔the party's published policy〕 of 〔date〕, the review date is 〔date〕, and corrections go through public issues. It is not certified, not endorsed, and not a claim of consensus.
 
-That second statement is deliberately checkable rather than persuasive. A reader can verify three things without trusting the author: the cited document and its date, whether the license's scope matches the field named in that document, and whether the review date exists. A statement that fails any of the three should be treated as a claim, not as a label.
+What such a statement would have to be checkable against, if one were ever made: the cited document and its date; whether the license's scope matches the field named in that document; and whether the review date exists. A statement that fails any of the three is a claim with a label attached, not a label.
+
+Publishing a specimen is not an offer to license the name to anyone. Whether the name should be available for use at all — on what terms, and who may verify it — is one of the questions this draft asks, not one it has settled.
 
 FH itself does not grant permissions or impose enforceable restrictions. Authors who need legal terms must use an actual license, ensure that they have the right to apply it, preserve third-party notices, and seek qualified advice where necessary.
 
@@ -333,7 +337,7 @@ Please use issues for contested questions and pull requests for concrete textual
 - Replaced the earlier worked example (which recorded a failing verdict) with the declaration, keeping its requirement-by-requirement assessment.
 - Rewrote P7 around the risk that declaring quietly replaces recognizing.
 - Added an “advance exclusions” item to the Human Impact Statement and a row for H3/H3b exclusions to the mechanisms table.
-- Reworked the sample statement in “Using FH in a repository” so that a project with a declared exclusion has a name to claim, with three things a reader can check.
+- Reframed the sample statement as a specimen of the proposal rather than an offer of use; the draft grants no permission to use the FH name.
 
 ## Changes in proposed draft v0.4
 
