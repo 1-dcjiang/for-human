@@ -1,6 +1,6 @@
 # FH-1.0 (Draft) — For Human
 
-**Proposed draft v0.6.1. Unfinished, unreviewed, no badge, no registry, no certification. This is not legal advice.**
+**Proposed draft v0.6.2. Unfinished, unreviewed, no badge, no registry, no certification. This is not legal advice.**
 
 ## In one screen
 
@@ -9,6 +9,7 @@
 - **What it asks for.** A narrow §5 exception for advance exclusion of specifically named parties on independently established grounds, and a narrow §6 exception for proportionate field restrictions backed by a published impact statement. Both reviewable, neither self-executing.
 - **What it does not ask for.** No exclusion by nationality, ethnicity, religion, political views, gender, or similar classes. No relabeling of an identity restriction as a behavioral condition.
 - **Three tracks.** recognized (H3): outside findings, review date. declared (H3b): the author's reasoning, review date. special condition (H3c): in force with no scheduled end — the easiest of the three to abuse, and this draft does not use it on its own behalf.
+- **Evidence labels.** Every claim attached to an exclusion carries one of three labels — external fact, policy choice, unverified — and the labels may not be traded up. The tracks say where the constraint comes from; the labels say what the author is holding.
 - **Where concrete exclusions live.** The normative text names no party. Case studies in `CASE-*.md` apply a track to a real party and are labeled as cases. The operative record belongs to the license that contains the exclusion.
 - **Status.** Unreviewed draft. No adoption, no permission to use the name. Criticism welcome as issues.
 
@@ -42,6 +43,7 @@ Good intentions, public source code, a TDM reservation, and an appeal procedure 
 
 - a proposal for narrowly defined human-benefit exceptions within the OSD, including limited advance exclusions under H3;
 - three exclusion tracks — recognized (H3), declared (H3b), special condition (H3c) — defined here, applied nowhere in the normative text;
+- an evidence-labeling requirement that applies to every track;
 - case studies that apply a track to a real party, in `CASE-*.md`;
 - a purpose-centered vocabulary for discussing source-available works;
 - a set of design commitments;
@@ -93,6 +95,27 @@ An advance exclusion remains an identity-based exclusion even when its justifica
 
 H3 defines the **recognized track**. FH permits two weaker instruments, the **declared exclusion** (H3b) and the **special condition** (H3c). Authors must say which track they are on. The three are not interchangeable.
 
+### Evidence labels — required on every track
+
+A track says where the constraint comes from. It does not say what the author is holding. Every claim attached to an exclusion must carry one of three labels, and the labels may not be traded up.
+
+| Label | What it means | What it does not mean |
+| --- | --- | --- |
+| **External fact** | A dated, independently checkable record: a published document, a court or regulator decision, a filing, a public registry entry | Not proof that a particular act occurred, that a person is who they appear to be, or that the record covers the scope claimed |
+| **Author's policy choice** | A rule the author deliberately wrote, within rights they hold | Not a finding, not consensus, not evidence that the rule is enforceable, and not a reason anyone else should adopt it |
+| **Unverified / evidence-limited** | A suspicion, inference, or allegation without independent corroboration | Must not be promoted by repetition, by a matching IP, domain, hosting provider, or tool name, or by being repeated on the same page |
+
+Rules that follow from the table:
+
+- **A policy choice does not become a fact** by being published, by being popular, or by being repeated by its author.
+- **Unverified material may be named as unverified**, and may be why an author acts, but it cannot be the grounds of a recognized exclusion (H3), and it cannot be described as the grounds of a declared one either: a declared exclusion must rest on records it can show, even where the inference drawn from them is the author's own.
+- **A dated document is still only a document.** The announcement at issue in [`CASE-001-anthropic.md`](CASE-001-anthropic.md) is an external fact as a text; the claim that it restricts the research commons while exempting the author is an inference, and is labeled as one there.
+- **Labels travel.** An adopter repeating a claim inherits its label. If they cannot show the record, they hold the weakest of the three.
+
+Why this is a separate axis: the tracks distinguish *where the constraint comes from*; the labels distinguish *what the author actually has*. An exclusion can be honestly labeled and still be a bad idea, and a bad exclusion can be filed under a strong-sounding track. The labels are what make the second case visible.
+
+**Source.** This taxonomy is adapted from `all_license_na`'s `POLICY-DECISIONS.md` and `EXCLUSION-REGISTER.md` (2026-12-21), which list the same three categories — external fact, rights-holder policy choice, unverified — and apply them per register entry. That version came first and is the better one; the difference is that it uses labels instead of a track system, while this draft uses both. Their scope choice — exclusion bound to the work rather than to the party — is not adopted here, and is argued on the other side at [mitnc#111](https://github.com/the-shop/mitnc/pull/111). Naming a source is not agreement with everything in it.
+
 ### H3b — Declared exclusions
 
 A declared exclusion is an exclusion the author states as their own judgment. It is permitted under FH, and it is never called recognition.
@@ -103,6 +126,7 @@ A declared exclusion must:
 - state the concrete conduct, with sources and dates, and why the conduct meets the human-progress ground in H3;
 - satisfy the necessity and proportionality test as an argued position, not a proven one, and say so;
 - carry a review date and a correction route;
+- label each claim it makes by evidence status, and never describe an inference as a record;
 - be labeled “author-declared exclusion” wherever it appears, and never presented as consensus, institutional finding, or certification; and
 - leave the work source-available: a declared exclusion does not make a license open source and cannot be cited as an OSD exception by anyone.
 
@@ -114,7 +138,7 @@ A special condition must:
 
 - be labeled “special-condition exclusion (end date TBD)” wherever it appears;
 - name the party and a bounded scope, and say whether the party's products are covered and whether the products' end users are;
-- state the conduct it rests on, with sources and dates;
+- state the conduct it rests on, with sources and dates, labeled by evidence status;
 - state that **no automatic expiry is in effect** and that the exclusion ends only if the author publishes a date or withdraws it; and
 - leave the work source-available, and claim no open-source status.
 
@@ -287,6 +311,7 @@ This checklist is for self-review. It is not a certification test.
 
 - Have I stated who is expected to benefit and who may be harmed?
 - For every advance exclusion, have I said which track it is on — recognized, declared, or special condition?
+- Have I labeled each claim as external fact, author's policy choice, or unverified — and kept the labels from drifting upward?
 - If a special condition, have I said plainly that the end is TBD, not triggered, and whether a party's products and their end users are covered?
 - Have I avoided calling a declaration, a permanence, or a TBD a consensus?
 - Have I avoided treating popularity, repetition, or accusations as public recognition?
@@ -312,7 +337,7 @@ A specimen, with no exclusion:
 
 A specimen, where the project withholds rights from a named party:
 
-> This project uses **For Human (draft)** as a design reference. It is **not open source** and does not claim to be. Its exclusion of 〔named party〕 is a **special-condition exclusion** under FH H3c: the grounds are 〔document, date〕, its end date is TBD — not scheduled, not triggered — and the products-versus-users boundary is stated in the register. It is not certified, not endorsed, and not a claim of consensus.
+> This project uses **For Human (draft)** as a design reference. It is **not open source** and does not claim to be. Its exclusion of 〔named party〕 is a **special-condition exclusion** under FH H3c: the grounds are 〔document, date〕, labeled as a policy choice rather than a finding; its end date is TBD — not scheduled, not triggered — and the products-versus-users boundary is stated in the register. It is not certified, not endorsed, and not a claim of consensus.
 
 What such a statement would have to be checkable against, if one were ever made: the cited document and its date, whether the license's scope matches the field named in it, and the register entry that fixes what “the party” covers. The end date cannot be checked because it does not exist yet.
 
@@ -328,9 +353,17 @@ Useful contributions include: identifying internal contradictions; showing how a
 
 Please use issues for contested questions and pull requests for concrete textual changes. Objections to any particular exclusion belong with the work that made it, in that work's register. Badges, visual identity, and promotional language are not current priorities.
 
+## Changes in proposed draft v0.6.2
+
+- **Adopted an evidence-labeling axis** alongside the three tracks: external fact, author's policy choice, unverified. Adapted from `all_license_na`'s `POLICY-DECISIONS.md` and `EXCLUSION-REGISTER.md` (2026-12-21), with the source named in the section itself and in this entry; that version came first and the credit is theirs.
+- Stated why the two axes are not the same: tracks say where the constraint comes from, labels say what the author is holding.
+- Prohibited label drift: a policy choice does not become a fact by being published, popular, or repeated; an inference is not a record.
+- Required H3b and H3c to label each claim by evidence status, and added a checklist item for label drift.
+- Recorded that the source's scope choice — exclusion bound to the work rather than to the party — is not adopted here.
+
 ## Changes in proposed draft v0.6.1
 
-- Added `CASE-001-anthropic.md`: Anthropic, PBC recorded as a **case study** under H3c rather than as this draft's own exclusion, in a separate file, after the framework, with the scope boundary and the falsification conditions stated.
+- Added `CASE-001-anthropic.md`: the party recorded as a **case study** under H3c rather than as this draft's own exclusion, in a separate file, after the framework, with the scope boundary and the falsification conditions stated.
 - Added a “Special cases” section that says why a case exists at all and why this separation is weaker than naming no party — sequence is checkable, motive is not.
 - Stated that the operative record of an exclusion belongs to the license, not to this repository.
 
