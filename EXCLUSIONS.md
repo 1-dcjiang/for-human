@@ -1,20 +1,20 @@
-# Optional exclusion register (experimental)
+# Optional exclusion register — empty template
 
-This file is an optional implementation template for projects that already have actual license terms providing for advance exclusion, enforcement, termination, cure, restoration, or appeal.
+This file is a **template**. It contains no entry, and it should stay that way in this repository.
 
-It is **not required by For Human**. Using it does not show that a project benefits humanity, and an entry in this file does not create, validate, or terminate legal rights by itself.
+Why: this repository holds the framework, and a framework that carries a party's name stops reading as neutral. The exclusion belongs to the work whose license actually contains it, recorded in that work's own repository. See H3c.
 
 ## Before using this template
 
 Consider whether a public register is appropriate at all. Public accusations and evidence may create privacy, safety, harassment, defamation, or confidentiality risks. A project may need a private reporting channel, redacted records, independent review, or no exclusion register.
 
-Do not publish personal information, confidential material, or evidence that you lack the right to disclose. When transparency and safety conflict, document the reason for redaction rather than exposing people to harm.
+Do not publish personal information, confidential material, or evidence you lack the right to disclose. When transparency and safety conflict, document the reason for redaction rather than exposing people to harm.
 
 Any grounds for exclusion, notice requirements, cure periods, appeal routes, response deadlines, and restoration rules must come from the actual governing terms. This template does not supply them.
 
-## Advance exclusions
+## Three tracks, one rule
 
-FH has three tracks for an advance exclusion, and an entry must say which one it is on:
+An entry must say which track it is on:
 
 - **recognized (H3)** — grounds established by independent institutions; carries a review date;
 - **declared (H3b)** — the author's published reasoning; carries a review date;
@@ -26,13 +26,25 @@ Naming a person or organization is not enough. Social-media metrics, repetition,
 
 A recognized or declared exclusion must be removed when its public grounds no longer hold. Material disagreement among credible sources should be recorded rather than omitted. For a special condition, the absence of an end is itself part of the record and should not be disguised by leaving the column blank.
 
+## Record the boundary, not just the name
+
+Every entry naming an organization must answer separately, in its own words:
+
+1. **The organization.** Is the entity itself excluded, and do affiliates count?
+2. **Its products and services.** Are uses that run through the organization's products covered?
+3. **The products' end users.** Is a person who happens to run this work through one of those products excluded? State yes or no explicitly; “it depends” is an answer only if you say what it depends on.
+4. **Its people.** Are employees, contractors, or officers excluded as individuals, or only when acting for the organization?
+5. **The seam.** Where an individual's own use becomes the organization's use — for example when output is fed into a pipeline the organization operates — say where the line is drawn.
+
+Most disputes about an exclusion are disputes about these five lines rather than about the exclusion itself, and the most common contradiction is writing “includes its products” on one line and “does not include its users” on the next without saying what separates them.
+
 ## Recording an action
 
-If this register is used, each entry should identify:
+Each entry should identify:
 
-1. which track it is on — recognized, declared, or special condition — and whether it is an advance exclusion or a conduct-based enforcement action;
-2. the work and license version to which the action relates;
-3. the specifically named individual or organization and the bounded scope of the exclusion;
+1. which track and whether it is an advance exclusion or a conduct-based enforcement action;
+2. the work and license version;
+3. the named party and the bounded scope, covering the five boundary lines above;
 4. the specific human-progress ground or clause allegedly violated;
 5. the public findings or the author's sources, as the track requires, and any material disagreement;
 6. other lawfully publishable evidence or a reference to a redacted record;
@@ -43,23 +55,21 @@ If this register is used, each entry should identify:
 11. the next review date, the end date, or `TBD` if none is scheduled; and
 12. the resolution, restoration, or removal date, if applicable.
 
-Correct material errors visibly. Do not silently rewrite a contested history, but remove or redact information when necessary for privacy, safety, confidentiality, or legal compliance. Record why the redaction occurred.
+Correct material errors visibly. Do not silently rewrite a contested history, but redact when necessary for privacy, safety, confidentiality, or legal compliance, and record why.
 
 ## Appeals and silence
 
-Public issues are one possible appeal mechanism, not a universal requirement. The appropriate route depends on the governing terms and the privacy and safety needs of the people involved.
+Public issues are one possible appeal mechanism, not a universal requirement.
 
-Earlier FH drafts proposed a default rule under which silence would suspend an exclusion after 14 days and restore rights after 30 days. That rule is **not adopted as a default** in this draft. A project should use such deadlines only if they are realistic, clearly incorporated into the governing terms, and legally reviewed where necessary.
+Earlier FH drafts proposed a default rule under which silence would suspend an exclusion after 14 days and restore rights after 30 days. That rule is **not adopted as a default**. Use such deadlines only if they are realistic, incorporated into the governing terms, and legally reviewed where necessary.
 
-Silence, delay, or the absence of a register entry should not be assumed to have a particular legal effect unless the actual governing terms and applicable law support that conclusion. A `TBD` end date likewise has no legal effect; it records the absence of a decision.
+Silence, delay, or an empty register entry has no assumed legal effect unless the actual terms and applicable law give it one. A `TBD` end date likewise has no legal effect; it records the absence of a decision.
 
 ## Register
 
-One entry is recorded below. It is a **special condition under H3c**, not a recognized exclusion: the grounds are the party's own publication, and the end date is `TBD`.
-
-| ID | Track and type | Work / license version | Named target and scope | Ground / clause | Findings, sources, redaction note | Notice / cure | Status and reasons | Correction / appeal route | Next review / end date | Resolution / restoration |
+| ID | Track and type | Work / license version | Named party and scope | Ground / clause | Findings, sources, redaction note | Notice / cure | Status | Correction / appeal route | Review / end date | Resolution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| E-001 | Special condition (H3c), advance exclusion | `for-human` v0.5; `MITNC-1.0` §2 | Anthropic, PBC; its affiliates; its crawlers, training / post-training / reinforcement-learning / distillation / evaluation pipelines; its products. Not its employees acting as private individuals, not its customers or users, not other labs | Conduct: the party's published policy of 2026-12-18 blocking public users from LLM pretraining research at all model sizes while keeping its own internal research models uncapped | The party's own announcement, <https://www.anthropic.com/news/expanding-safeguards-ai-research>. No independent institutional finding exists; recognition is **not claimed** | None applicable: advance exclusion, not enforcement | Active. Excluded now; no automatic expiry; revisable only by published amendment | Public issues on `1-dcjiang/for-human` | **TBD — not scheduled, not triggered** | — |
+| — | — | — | — | — | — | — | — | — | — | — |
 
 ## Optional public appeal format
 
@@ -69,8 +79,8 @@ If public issues are appropriate and permitted by the governing terms, an appeal
 appeal: <register-id>
 ```
 
-The appeal should identify the contested entry, explain the disagreement, and avoid publishing unnecessary personal or confidential information. Both the appeal and the response should remain available for review unless redaction or removal is justified and documented.
+The appeal should identify the contested entry, explain the disagreement, and avoid publishing unnecessary personal or confidential information.
 
 ---
 
-This template is experimental and is not legal advice. Consult a qualified professional before relying on an exclusion, termination, or restoration process.
+This template is experimental and is not legal advice.
