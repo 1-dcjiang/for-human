@@ -2,7 +2,7 @@
 
 **Draft. No badge, no registry, no certification. Not legal advice.**
 
-中文一句话：**镜像源（mirror source）**——指一种作品，它的许可拒绝向一个自己先把同一领域对公众关上的主体授权。判定只靠公开文件，不需要机构、不需要共识、不需要谁批准。
+中文一句话：**镜像源**——一种作品，它的许可拒绝向一个自己先把同一领域对公众关上的主体授权。判定只靠公开文件，不需要机构、不需要共识、不需要谁批准。
 
 ---
 
@@ -10,7 +10,7 @@
 
 A project that refuses Anthropic can currently be described only negatively: *not open source*, *source-available*, *an identity-based restriction*. Each is accurate. None is a name a maintainer can put in a README without sounding like they are apologizing for something.
 
-The missing name does work on its own: it makes a considered position look like an accident, a grudge, or a marketing stunt. That is the gap this page tries to fill.
+The missing name does work on its own: it makes a considered position look like an accident, a grudge, or a marketing stunt. That is the gap this page tries to fill — not with a better adjective, but with a claim that can be checked.
 
 ## The name
 
@@ -29,6 +29,20 @@ Three questions. Each is answerable from a public document, without trusting the
 3. **Does the restriction end when the closure ends?** There must be a withdrawal condition tied to the target's policy — a sunset, a review date, or an automatic expiry.
 
 All three: **mirror source**. Any one missing: not. There is no partial credit and no discretion.
+
+## How to claim it
+
+If all three questions are answerable, this sentence can be pasted into a README without further permission. It claims a checkable property and nothing else:
+
+> This work is a **mirror source**. Its license withholds rights from 〔named party〕 because 〔named party〕 withheld 〔the same field〕 from the public on 〔date〕, while keeping it available internally. The withholding ends 30 days after that policy is withdrawn or materially narrowed, and is suspended if no review determination is published within 90 days of each review date. Cited document: 〔link〕. **It is not open source.**
+
+A third party can verify the claim in about two minutes:
+
+1. open the cited document and check the date and the field;
+2. open the license and check that the scope is the same field, not a wider one;
+3. search the license for a withdrawal condition and a review date.
+
+If any step fails, the claim is wrong and the label comes off. That is the whole enforcement mechanism, and it is intended to be enough to start with.
 
 ## Why this is a name and not a fig leaf
 
@@ -49,17 +63,29 @@ Mirror source sits beside open source the way *source-available* does: a real ca
 
 1. **Closed first?** Yes. On 2026-12-18 Anthropic announced ([*Expanding our safeguards on AI research*](https://www.anthropic.com/news/expanding-safeguards-ai-research)) that, starting with its next Opus model, it will block public users from LLM pretraining research — pretraining data, tokenizers, architectures, optimizers, scaling, at all model sizes — and cap released models' AI R&D capabilities, while keeping its own internal research models uncapped. Field closed for others: research on pretraining.
 2. **Same field, no wider?** Yes, largely. `MITNC-1.0` withholds training, evaluation, distillation, and internal-research use from Anthropic, PBC, its affiliates, and its pipelines — the same field, not the company's unrelated activities. Its own `LICENSE` defines the scope.
-3. **Ends when the closure ends?** **No.** `MITNC-1.0` has no withdrawal condition, no review date, and no sunset tied to the announcement.
+3. **Ends when the closure ends?** **Not in the published license.** `MITNC-1.0` as released on 2026-12-20 has no withdrawal condition, no review date, and no sunset.
 
-**Verdict: a mirror-source candidate, not yet a mirror source.** The defect is one clause wide: a condition stating that the exclusion lapses if the target's policy is withdrawn or materially narrowed, with a review date. Until that clause exists, question 3 fails, and the honest description remains *source-available with a named exclusion*.
+**Verdict, as published: a mirror-source candidate, not a mirror source.** The defect is one subsection wide.
 
-This is the useful part of a test: it names a specific, fixable gap instead of arguing about motives.
+### The fix, already written
+
+Section **2(e) — Sunset, Review, and Restoration** was proposed upstream in [the-shop/mitnc#107](https://github.com/the-shop/mitnc/pull/107):
+
+- it defines the policy it answers, with its date;
+- it sets review dates (2027-06-30, then annually) with a required published determination;
+- it restores rights 30 days after a determination that the policy is withdrawn or materially narrowed;
+- it suspends the exclusion if no determination is published within 90 days of a review date.
+
+**If 2(e) is merged, `MITNC-1.0` passes question 3 and the name applies to the license as published.** If it is rejected, any downstream adopter can append 2(e) to their own copy and pass the test themselves; the clause is written to be lifted verbatim.
+
+This case is also the first evidence that the test is useful for something other than sorting: it located a specific, one-clause gap in the license that motivated it.
 
 ## What fails the test, and why that matters
 
 | Exclusion | 1. Closed first | 2. Same field | 3. Ends with closure | Verdict |
 | --- | --- | --- | --- | --- |
-| Anthropic, PBC by `MITNC-1.0` | yes | yes | **no** | candidate |
+| Anthropic, PBC by `MITNC-1.0` as published | yes | yes | **no** | candidate |
+| Anthropic, PBC by `MITNC-1.0` + §2(e) | yes | yes | yes | **mirror source** |
 | A competitor's product | no | — | — | not mirror |
 | Residents of a country | no (identity, not policy) | — | — | not mirror |
 | A journalist who criticized the project | no | — | — | not mirror |
