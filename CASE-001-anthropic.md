@@ -30,6 +30,32 @@ The author's reading, stated as a reading: the company restricts for the public 
 
 Two of five requirements fail, which is why the case cannot sit on the recognized track. H3c exists for that situation and does not pretend otherwise: it trades the date for an undated “in force now”.
 
+## Why this is the best-fit subject for this track
+
+“Best fit” here means one thing only: **among the parties an author could name, this one requires the least contestable fact-finding.** It does not mean worst actor, most harmful, or most deserving. It is a statement about evidence, not about blame.
+
+The reason is that almost nothing in the case has to be established by the author. The restriction, its scope, its asymmetry with the company's own internal practice, and the date are all in the company's own publication. There is no allegation to prove, no whistleblower to protect, no inference from silence, and no dispute about what was said — only about what it means. A case built this way can be checked by a reader in one sitting, which is the most an H3c entry can offer when it has no date to offer.
+
+Compare the alternatives an author might reach for:
+
+| Candidate | Why it is a worse fit |
+| --- | --- |
+| An actor with several independent institutional findings | It does not need H3c. It belongs on the recognized track, where the grounds are external. Using the weak track for a well-evidenced case would be a downgrade dressed as humility. |
+| An actor known mainly through accumulated allegations | Nothing citable with a date and a scope. H3b requires sources; H3c requires sources too. Repetition is not a source. |
+| An actor excluded for competing commercially | Fails the ground in H3 outright: lawful competition is not a human-progress harm. |
+| An actor whose restriction applies to everyone equally, including itself | No asymmetry to point at, so the stated ground evaporates. |
+| An actor whose conduct is diffuse and undocumented | Undateable, unbounded, and unanswerable — the case could never be falsified, which makes it useless as a case. |
+| Something larger than one company: a state, a sector, a class of users | Excluded by construction. H3 and H3c permit only a specifically identified individual or organization, never a class of people. |
+
+Anthropic sits at the intersection the track was written for: a single named organization; a restriction the organization published itself; a stated asymmetry between what it forbids others and what it keeps for itself; a subject matter — access to research capability — that is squarely what a human-progress claim is about; and a scope narrow enough to state in five lines.
+
+Two qualifications belong next to that, because a “best fit” claim is easy to inflate:
+
+- **The criterion is the author's.** “Self-published, asymmetric, dated, bounded” was chosen, not discovered. Someone who valued different evidence would rank candidates differently, and could reasonably say the criterion was shaped to reach this result.
+- **Best fit does not improve the case's legal or moral standing.** It remains an identity-based restriction under OSD §5, it still fails the recognition requirement, and its proportionality is still untested. Being the cleanest available example of a weak instrument does not make the instrument strong.
+
+There is also a narrower sense in which this is the right subject: it is the case that shows why the track exists. A party with institutional findings does not need an undated exclusion — it can be excluded on grounds it did not write. This party cannot, because the only record is its own. A framework that wants to discuss that situation honestly needs exactly one such case, and this is the cleanest one available.
+
 ## The boundary
 
 The boundary is the part that decides whether this case is coherent. Short form, with the register as the authoritative version:
@@ -45,7 +71,7 @@ A case that covered “its products” and “not its users” without saying wh
 ## What would falsify this case
 
 - If the announcement is reversed or superseded and the case stands unchanged, it is no longer about conduct and should be rewritten as a case about the party.
-- If the same reasoning would exclude many other labs, it was never narrow, and H3's bounding requirement failed in substance.
+- If the same reasoning would exclude many other labs, it was never narrow, and H3's bounding requirement failed in substance — and the “best fit” claim above fails with it, because breadth is what makes a fit poor.
 - If an independent institutional record later appears, the case belongs on the recognized track, not this one.
 - If the end date is never set and the absence is never revisited, `TBD` functioned as permanent, and should be read as having done so.
 
@@ -55,9 +81,10 @@ A case that covered “its products” and “not its users” without saying wh
 - Not an endorsement of `MITNC-1.0`, which is a source-available license under the OSD as it stands.
 - Not a template for other labs, companies, or countries. The reasoning here is about one actor's own published rule restricting others while exempting itself; whether it travels is exactly what a reader should test.
 - Not permission for anyone to invoke this case, this draft, or the FH name.
+- Not a ranking of who is worst. “Best fit for this track” is a claim about how little has to be proved, and nothing more.
 
 ## Operative record
 
 The binding record of the exclusion, including its scope and its `TBD` end status, is kept by the license that contains it: <https://github.com/1-dcjiang/mitnc/blob/add-exclusion-register/EXCLUSIONS.md> (branch `add-exclusion-register`, pending merge). If that record and this case ever disagree, that record governs and this file is wrong.
 
-*Recorded 2026-12-21.*
+*Recorded 2026-12-21. Amended 2026-12-21 to state why this party is the best-fit subject for H3c, rather than the worst actor or the most deserving one.*
