@@ -1,6 +1,6 @@
 # FH-1.0 (Draft) — For Human
 
-**Proposed draft v0.4. Unfinished, unreviewed, no badge, no registry, no certification. This is not legal advice. Do not rely on this draft as the basis for legal, safety, or business decisions.**
+**Proposed draft v0.5. Unfinished, unreviewed, no badge, no registry, no certification. This is not legal advice. Do not rely on this draft as the basis for legal, safety, or business decisions.**
 
 > For Human asks when the demands of human progress might justify special treatment within the Open Source Definition. Its starting commitments are human welfare, dignity, agency, and broadly shared public benefit. Advance exclusions and use restrictions are possible exceptions to evaluate under strict conditions, not the goal.
 
@@ -9,6 +9,8 @@
 FH is an early-stage reform proposal and design framework, and a request for criticism. It is not a license, a legal standard, an ethical certification, or a finished definition.
 
 Draft v0.4 deliberately reframes the project. Earlier drafts focused too heavily on exclusion procedures. Those procedures may be useful in some circumstances, but procedural compliance does not establish that a work benefits people.
+
+Draft v0.5 adds a worked example applying H3 to the case its early readers ask about — Anthropic, PBC, the company behind Claude — and records honestly where that application currently fails its own test.
 
 No author can make a work beneficial to humanity merely by attaching the FH name to it. An FH-related claim should remain open to evidence, disagreement, and revision.
 
@@ -110,6 +112,34 @@ Document important disagreements, uncertainty, and changes. Do not convert self-
 
 FH should make it easier to say “this part is unresolved” without treating that admission as failure.
 
+## Worked example: Anthropic, PBC and Claude
+
+H3 is worth having only if it can be applied to a live case without fudging the result. The case its early readers ask about is Anthropic, PBC, the company that makes Claude. This section applies the test and records the outcome as of 2026-12-21. It is one author's application of H3, not a recognition conferred by FH — H3 states that FH does not confer recognition, and this section does not create an exception to that.
+
+**What is documented, from the party's own publication.** On 2026-12-18, Anthropic announced ([*Expanding our safeguards on AI research*](https://www.anthropic.com/news/expanding-safeguards-ai-research)) that, starting with its next Opus model, it will block public users from conducting LLM pretraining research — pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes — and cap released models' AI R&D capabilities, while keeping its own internal research models uncapped.
+
+**Applying the five H3 requirements:**
+
+| Requirement | Assessment | Verdict |
+| --- | --- | --- |
+| Human-progress ground | The conduct is specific, dated, attributable to the party, and bears on who is allowed to do research. It is not identity, belief, or lawful competition as such. | Arguably met |
+| Publicly recognized grounds | The primary record is the party's own announcement. No independent finding from a credible institution — research-integrity body, funder, regulator, standards organization — states that this conduct warrants exclusion. Commentary is abundant; documented agreement among independent institutions is not. | **Not met** |
+| Named and bounded target | Anthropic, PBC can be named precisely, and the scope can be limited to the entity and its own pipelines rather than to employees or customers. | Met in principle |
+| Necessity and proportionality | Not established. No narrower instrument has been shown to fail; a TDM reservation, a narrower license term, or a field-of-use term scoped to pretraining research are all less restrictive candidates that have not been tested. | Not met |
+| Review and correction | A review date and a correction route can be written. Neither exists yet. | Achievable, not yet present |
+
+**Result.** An advance exclusion of Anthropic, PBC under H3 does not currently qualify: it fails the public-recognition requirement and does not yet show necessity. The honest description of `MITNC-1.0` therefore remains what that license says about itself — an identity-based restriction, justified in its author's view, and not open source.
+
+**What would change this verdict**, stated in advance so that it can be checked rather than argued:
+
+- independent findings, published and citable, from institutions with relevant standing, that the described conduct warrants exclusion;
+- evidence that narrower instruments were tried or are structurally unable to address the harm;
+- a named, bounded scope, a review date, and a correction route.
+
+If those appear, the exclusion becomes arguable under H3 and the table above changes. If they do not, this example shows the mechanism working as designed: a widely felt grievance that does not meet its own evidentiary bar. That outcome is uncomfortable, and it is the price of a bar that is not decorative.
+
+One honest note about the author of this draft: they are not neutral about the case. Recording a failing verdict against a party one disapproves of is the cheapest possible test of a rule, and passing it does not prove the rule is fair. It only proves the rule is not yet an instrument of the author's preference.
+
 ## Human Impact Statement
 
 An author may place this statement in `HUMAN_IMPACT.md` and link it prominently from the project README.
@@ -124,6 +154,7 @@ The statement should answer, at a minimum:
 6. **Limitations:** What restrictions exist, why are they considered necessary, and what less restrictive alternatives were considered?
 7. **Agency and remedy:** How can affected people question decisions, report harm, or seek correction?
 8. **Uncertainty and review:** What remains unknown, what evidence would change the author’s position, and when will this statement be reviewed?
+9. **Advance exclusions (if any):** Which specific parties are excluded, on what public grounds and with which sources, with what scope, review date, and correction route — and how each of the five H3 requirements is satisfied.
 
 A short, honest statement is preferable to a comprehensive-looking statement with no supporting evidence.
 
@@ -134,6 +165,7 @@ The following are tools to evaluate, not requirements for calling a project “F
 | Mechanism | Possible value | Important limits and risks |
 | --- | --- | --- |
 | Actual license terms | State permissions and restrictions with legal precision | FH itself grants no rights; enforceability and interpretation vary by jurisdiction |
+| Advance exclusion of a named party (H3) | States a documented judgment about one actor instead of hiding it | Remains an identity-based restriction under OSD §5 whatever its justification, and is only as good as its public record |
 | Machine-readable TDM reservation | Express a rights reservation in a standard form where applicable | It is not inherently pro-human, and its legal effect depends on context and law |
 | Notice and cure | Reduce surprise and allow correctable violations to be fixed | A cure period may not address irreversible harm |
 | Appeal and restoration | Correct mistakes and reduce arbitrary enforcement | Procedures can be gamed, costly, inaccessible, or controlled by the same author whose decision is challenged |
@@ -206,6 +238,14 @@ Public recognition can be manipulated by states, platforms, concentrated media o
 
 FH still needs a more precise method for evaluating source independence, material disagreement, the quality of public findings, and the point at which recognition has decayed or must be withdrawn. Until then, “publicly recognized” remains an evidentiary threshold to argue about, not a status that an author can simply announce.
 
+The first live case shows the difficulty concretely. For Anthropic, PBC, the documented record is largely the party's own announcement plus commentary; no independent institutional finding yet states that exclusion is warranted. A threshold that the motivating case cannot meet is either correctly strict or unusably strict, and this draft cannot yet tell which. That ambiguity is P6, not a defect to be edited away.
+
+### P7 — Does a failed first application make the mechanism useless?
+
+If H3 cannot be satisfied by the case that prompted the project, two readings are available. The strict reading: the bar is working, and the case simply lacks evidence. The permissive reading: the bar demands institutions that do not exist for this kind of harm, so it will never be satisfied in practice.
+
+FH currently takes the strict reading and does not soften the bar to fit the case. Whether that is integrity or self-defeat is unresolved.
+
 ## Honesty checklist
 
 This checklist is for self-review. It is not a certification test.
@@ -245,7 +285,17 @@ Useful contributions include:
 - proposing evidence that could support or weaken an impact claim; and
 - improving the separation between values, design principles, and legal mechanisms.
 
+The most useful single contribution at this stage would be a worked example of a named identity-based exclusion whose author defends it openly as such, satisfies the H3 record, and does not relabel it. That position has not yet been demonstrated end to end.
+
 Please use issues for contested questions and pull requests for concrete textual changes. Badges, visual identity, and promotional language are not current priorities.
+
+## Changes in proposed draft v0.5
+
+- Added “Worked example: Anthropic, PBC and Claude”, applying all five H3 requirements and recording where the case currently fails.
+- Added P7 on whether a failed first application makes H3 useless in practice.
+- Extended P6 with the evidentiary weakness of the first live case.
+- Added an “advance exclusions” item to the Human Impact Statement.
+- Added a row for H3 advance exclusions to the mechanisms table.
 
 ## Changes in proposed draft v0.4
 
