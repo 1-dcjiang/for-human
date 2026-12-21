@@ -10,7 +10,7 @@ FH is an early-stage reform proposal and design framework, and a request for cri
 
 Draft v0.4 deliberately reframes the project. Earlier drafts focused too heavily on exclusion procedures. Those procedures may be useful in some circumstances, but procedural compliance does not establish that a work benefits people.
 
-Draft v0.5 adds a worked example applying H3 to the case its early readers ask about — Anthropic, PBC, the company behind Claude — and records honestly where that application currently fails its own test.
+Draft v0.5 names the party this draft excludes — Anthropic, PBC — and distinguishes that declaration from a publicly recognized exclusion. The exclusion is stated, not deferred, and it is labeled as an author's judgment rather than a finding.
 
 No author can make a work beneficial to humanity merely by attaching the FH name to it. An FH-related claim should remain open to evidence, disagreement, and revision.
 
@@ -37,6 +37,7 @@ Good intentions, public source code, a TDM reservation, and an appeal procedure 
 FH currently consists of:
 
 - a proposal for narrowly defined, reviewable human-benefit exceptions within the OSD, including limited advance exclusions under H3;
+- a distinction between recognized exclusions and declared exclusions, and one declared exclusion of its own;
 - a purpose-centered vocabulary for discussing source-available works;
 - a set of design commitments;
 - a Human Impact Statement for making claims and uncertainties visible;
@@ -50,6 +51,7 @@ FH is not:
 - a claim that the current Open Source Definition already provides special treatment for human-benefit claims;
 - a license that grants or removes legal rights by itself;
 - a certification that a work is ethical, safe, or beneficial;
+- a finding by any institution, and no determination it states should be cited as one;
 - permission to exclude people based on nationality, ethnicity, religion, political views, gender, or similar group characteristics;
 - a substitute for technical safeguards, institutional governance, democratic decision-making, or professional legal advice; or
 - a claim that one author can decide what is good for everyone.
@@ -82,13 +84,38 @@ An advance exclusion must satisfy all of the following:
 - **Necessity and proportionality.** The exclusion is directly connected to the stated human-progress purpose, and no narrower measure would adequately address the harm.
 - **Review and correction.** The exclusion has a stated review date, is withdrawn when its grounds no longer hold, and provides a realistic way to submit corrections or appeal where feasible and safe.
 
-No person or organization is inherently or permanently “recognized” as an exclusion target. Recognition attaches to a named party only in relation to specific public grounds and evidence, remains contestable, and must be reassessed. FH itself does not maintain or confer such recognition.
+No person or organization is inherently or permanently “recognized” as an exclusion target. Recognition attaches to a named party only in relation to specific public grounds and evidence, remains contestable, and must be reassessed. FH itself does not confer public recognition, and nothing FH states about a party may be cited as recognition by anyone else.
 
 An advance exclusion remains an identity-based exclusion even when its justification is based on conduct. The evidence changes its justification, not its classification.
 
+H3 defines the **recognized track**, which requires an evidentiary record outside the author. FH also permits a weaker instrument, the **declared exclusion**, defined in H3b. Authors must say which track they are on. The two are not interchangeable.
+
+### H3b — Declared exclusions
+
+A declared exclusion is an exclusion the author states as their own judgment. It is permitted under FH, and it is never called recognition.
+
+A declared exclusion must:
+
+- name a specific individual or organization and define a bounded scope;
+- state the concrete conduct, with sources and dates, and why the conduct meets the human-progress ground in H3;
+- satisfy the necessity and proportionality test as an argued position, not as a proven one, and say so;
+- carry a review date and a correction route;
+- be labeled “author-declared exclusion” wherever it appears, and never presented as consensus, institutional finding, or certification; and
+- leave the work source-available: a declared exclusion does not make a license open source and cannot be cited as an OSD exception by anyone.
+
+| | Recognized exclusion (H3) | Declared exclusion (H3b) |
+| --- | --- | --- |
+| Grounds | Findings by independent institutions | The author's published reasoning and sources |
+| Required label | “identity-based exclusion with publicly recognized grounds” | “author-declared exclusion” |
+| What others can check | The record, independently | The author's consistency and honesty |
+| Effect on open-source status | None until the OSD changes | None; the work stays source-available |
+| Effect of being wrong | The record can be corrected by others | Only the author can withdraw it |
+
+A declared exclusion is not a lesser truth. It is the same decision, taken by one party, with the label stating who took it.
+
 ### H4 — Explicit, proportionate, and satisfiable limitations
 
-Any limitation other than a valid H3 advance exclusion should be written clearly, connected to the stated purpose, no broader than necessary, and possible to satisfy.
+Any limitation other than a valid H3 or H3b advance exclusion should be written clearly, connected to the stated purpose, no broader than necessary, and possible to satisfy.
 
 If an entire field of use has no compliant form, disclose that the term is a field-of-use restriction. Do not describe it as a behavior-based exclusion merely because termination occurs after a violation.
 
@@ -112,33 +139,33 @@ Document important disagreements, uncertainty, and changes. Do not convert self-
 
 FH should make it easier to say “this part is unresolved” without treating that admission as failure.
 
-## Worked example: Anthropic, PBC and Claude
+## Excluded party: Anthropic, PBC (author-declared)
 
-H3 is worth having only if it can be applied to a live case without fudging the result. The case its early readers ask about is Anthropic, PBC, the company that makes Claude. This section applies the test and records the outcome as of 2026-12-21. It is one author's application of H3, not a recognition conferred by FH — H3 states that FH does not confer recognition, and this section does not create an exception to that.
+Stated plainly: **Anthropic, PBC — the company that makes Claude — is the party this draft excludes, and works that adopt FH should exclude it.** This is a declared exclusion under H3b. The judgment is the author's, published with its reasons, scope, review date, and correction route. It is not a finding by any institution, and it must not be cited as one.
 
-**What is documented, from the party's own publication.** On 2026-12-18, Anthropic announced ([*Expanding our safeguards on AI research*](https://www.anthropic.com/news/expanding-safeguards-ai-research)) that, starting with its next Opus model, it will block public users from conducting LLM pretraining research — pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes — and cap released models' AI R&D capabilities, while keeping its own internal research models uncapped.
+**The conduct.** On 2026-12-18, Anthropic announced ([*Expanding our safeguards on AI research*](https://www.anthropic.com/news/expanding-safeguards-ai-research)) that, starting with its next Opus model, it will block public users from conducting LLM pretraining research — pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes — and cap released models' AI R&D capabilities, while keeping its own internal research models uncapped.
 
-**Applying the five H3 requirements:**
+**Why that is the ground.** Permissive source is a contribution to a commons. A party may decline to contribute; it may not close a field of inquiry to everyone else while keeping that field open to itself, and then draw freely from the work of the people it just excluded. The asymmetry is the whole of the objection. It is not that the company is Anthropic, and it is not that the company is large, and it is not that Claude exists.
 
-| Requirement | Assessment | Verdict |
-| --- | --- | --- |
-| Human-progress ground | The conduct is specific, dated, attributable to the party, and bears on who is allowed to do research. It is not identity, belief, or lawful competition as such. | Arguably met |
-| Publicly recognized grounds | The primary record is the party's own announcement. No independent finding from a credible institution — research-integrity body, funder, regulator, standards organization — states that this conduct warrants exclusion. Commentary is abundant; documented agreement among independent institutions is not. | **Not met** |
-| Named and bounded target | Anthropic, PBC can be named precisely, and the scope can be limited to the entity and its own pipelines rather than to employees or customers. | Met in principle |
-| Necessity and proportionality | Not established. No narrower instrument has been shown to fail; a TDM reservation, a narrower license term, or a field-of-use term scoped to pretraining research are all less restrictive candidates that have not been tested. | Not met |
-| Review and correction | A review date and a correction route can be written. Neither exists yet. | Achievable, not yet present |
+**Scope.** Anthropic, PBC; its affiliates; and its crawlers, training, post-training, reinforcement-learning, distillation, and evaluation pipelines, and its products. Not its employees acting as private individuals, not its customers or users, not other labs, and not any other organization merely because it interacts with Anthropic.
 
-**Result.** An advance exclusion of Anthropic, PBC under H3 does not currently qualify: it fails the public-recognition requirement and does not yet show necessity. The honest description of `MITNC-1.0` therefore remains what that license says about itself — an identity-based restriction, justified in its author's view, and not open source.
+**Review and correction.** Review date: **2027-06-30**, or earlier if the conduct changes. Corrections and appeals through public issues on this repository. If the announcement is reversed or materially narrowed, this section is withdrawn and the change is recorded in the changelog.
 
-**What would change this verdict**, stated in advance so that it can be checked rather than argued:
+**Assessment against H3's five requirements:**
 
-- independent findings, published and citable, from institutions with relevant standing, that the described conduct warrants exclusion;
-- evidence that narrower instruments were tried or are structurally unable to address the harm;
-- a named, bounded scope, a review date, and a correction route.
+| Requirement | Status |
+| --- | --- |
+| Human-progress ground | Met: a specific, dated, self-published decision about who may conduct research |
+| Publicly recognized grounds | **Not met, and not claimed.** No independent institutional finding states that this conduct warrants exclusion. FH states a position; it does not produce the record that would make it a recognized exclusion |
+| Named and bounded target | Met: one entity, a defined scope, explicit exclusions from the scope |
+| Necessity and proportionality | Argued, not proven. No narrower instrument has been shown to fail; this is the weakest link in the case and is stated as such |
+| Review and correction | Review date set; public correction route set |
 
-If those appear, the exclusion becomes arguable under H3 and the table above changes. If they do not, this example shows the mechanism working as designed: a widely felt grievance that does not meet its own evidentiary bar. That outcome is uncomfortable, and it is the price of a bar that is not decorative.
+**What this costs.** The obvious objection is that an author who names a target has made the framework an instrument of their own preference — which is exactly what this draft criticizes in others. That objection is correct, and it is not answered by the fact that the preference is widely shared. The only answer offered here is procedural honesty: the reasons are published, the label says who decided, the scope is narrow enough to check, the review date is real, and the label forbids anyone from citing this as consensus.
 
-One honest note about the author of this draft: they are not neutral about the case. Recording a failing verdict against a party one disapproves of is the cheapest possible test of a rule, and passing it does not prove the rule is fair. It only proves the rule is not yet an instrument of the author's preference.
+A second cost: because the exclusion is declared rather than recognized, it cannot support a claim that the OSD should change. FH's reform argument remains unproven, and this section is a position, not evidence for it.
+
+**What would make this section wrong.** If the announcement is reversed or narrowed and the section is not withdrawn. If the same reasoning, applied consistently, would exclude many other labs — in which case the exclusion was never narrow and should be replaced by a general rule or dropped. If institutions with standing examine the conduct and conclude it does not warrant exclusion, the section should be rewritten or withdrawn, and the withdrawal recorded.
 
 ## Human Impact Statement
 
@@ -154,7 +181,7 @@ The statement should answer, at a minimum:
 6. **Limitations:** What restrictions exist, why are they considered necessary, and what less restrictive alternatives were considered?
 7. **Agency and remedy:** How can affected people question decisions, report harm, or seek correction?
 8. **Uncertainty and review:** What remains unknown, what evidence would change the author’s position, and when will this statement be reviewed?
-9. **Advance exclusions (if any):** Which specific parties are excluded, on what public grounds and with which sources, with what scope, review date, and correction route — and how each of the five H3 requirements is satisfied.
+9. **Advance exclusions (if any):** Which specific parties are excluded, on which track — recognized or declared — with what sources, scope, review date, and correction route.
 
 A short, honest statement is preferable to a comprehensive-looking statement with no supporting evidence.
 
@@ -165,7 +192,7 @@ The following are tools to evaluate, not requirements for calling a project “F
 | Mechanism | Possible value | Important limits and risks |
 | --- | --- | --- |
 | Actual license terms | State permissions and restrictions with legal precision | FH itself grants no rights; enforceability and interpretation vary by jurisdiction |
-| Advance exclusion of a named party (H3) | States a documented judgment about one actor instead of hiding it | Remains an identity-based restriction under OSD §5 whatever its justification, and is only as good as its public record |
+| Advance exclusion of a named party (H3 / H3b) | States a judgment about one actor instead of hiding it | Remains an identity-based restriction under OSD §5 whatever its justification, and is only as good as its public reasoning |
 | Machine-readable TDM reservation | Express a rights reservation in a standard form where applicable | It is not inherently pro-human, and its legal effect depends on context and law |
 | Notice and cure | Reduce surprise and allow correctable violations to be fixed | A cure period may not address irreversible harm |
 | Appeal and restoration | Correct mistakes and reduce arbitrary enforcement | Procedures can be gamed, costly, inaccessible, or controlled by the same author whose decision is challenged |
@@ -183,6 +210,8 @@ The current OSD addresses different questions in different clauses. OSD §5 conc
 Unless and until the OSD is formally changed, a work whose actual terms are incompatible with it remains **source-available, not open source**. Advocating an exception does not authorize a project to claim that the exception already exists.
 
 The request concerns both §5 and §6. Under §5, FH seeks only the narrow advance-exclusion exception defined in H3 for specifically identified individuals or organizations with publicly recognized grounds. It does not seek permission to exclude nationalities, ethnicities, religions, political groups, genders, or other broad classes of people. Under §6, FH asks whether a field-of-use restriction could qualify when it satisfies H4 and is supported by the Human Impact Statement. Neither exception is self-executing, and neither follows merely from invoking humanity or progress.
+
+None of this converts a declared exclusion into a recognized one. `MITNC-1.0` remains source-available under the OSD as it stands, and FH does not claim otherwise.
 
 Open-source status does not, by itself, prove that a particular application benefits humanity. Conversely, a human-benefit claim does not, by itself, prove that an exception to the OSD is justified. FH exists to examine what evidence, limits, review, and accountability such an exception would require.
 
@@ -238,20 +267,21 @@ Public recognition can be manipulated by states, platforms, concentrated media o
 
 FH still needs a more precise method for evaluating source independence, material disagreement, the quality of public findings, and the point at which recognition has decayed or must be withdrawn. Until then, “publicly recognized” remains an evidentiary threshold to argue about, not a status that an author can simply announce.
 
-The first live case shows the difficulty concretely. For Anthropic, PBC, the documented record is largely the party's own announcement plus commentary; no independent institutional finding yet states that exclusion is warranted. A threshold that the motivating case cannot meet is either correctly strict or unusably strict, and this draft cannot yet tell which. That ambiguity is P6, not a defect to be edited away.
+FH's own exclusion of Anthropic, PBC is declared rather than recognized, and that is the honest classification: for this conduct, no independent institutional record yet exists. The declared track does not lower the bar in H3; it sits beside it and is labeled differently.
 
-### P7 — Does a failed first application make the mechanism useless?
+### P7 — Does the declared track make the recognized track pointless?
 
-If H3 cannot be satisfied by the case that prompted the project, two readings are available. The strict reading: the bar is working, and the case simply lacks evidence. The permissive reading: the bar demands institutions that do not exist for this kind of harm, so it will never be satisfied in practice.
+If a declaration is available whenever recognition is unavailable, authors will declare, and the requirement of an external record becomes decorative. This is a real risk, and FH offers no structural defence against it — only a labeling rule: a declared exclusion cannot be cited as recognition, cannot support an open-source claim, and cannot be counted as evidence that the reform argument holds.
 
-FH currently takes the strict reading and does not soften the bar to fit the case. Whether that is integrity or self-defeat is unresolved.
+Whether that labeling rule is enough, or whether the declared track will simply absorb the recognized one, is unresolved. The test will be whether FH's own declaration stays narrow and gets withdrawn when its grounds change — or grows.
 
 ## Honesty checklist
 
 This checklist is for self-review. It is not a certification test.
 
 - Have I stated who is expected to benefit and who may be harmed?
-- For every advance exclusion, have I published independent evidence, a bounded target, a review date, and a correction route?
+- For every advance exclusion, have I said which track it is on, and published its sources, scope, review date, and correction route?
+- Have I avoided calling a declaration a consensus?
 - Have I avoided treating popularity, repetition, or accusations as public recognition?
 - Have I considered people affected without using the work?
 - Are all limitations explicit and possible to satisfy?
@@ -285,17 +315,18 @@ Useful contributions include:
 - proposing evidence that could support or weaken an impact claim; and
 - improving the separation between values, design principles, and legal mechanisms.
 
-The most useful single contribution at this stage would be a worked example of a named identity-based exclusion whose author defends it openly as such, satisfies the H3 record, and does not relabel it. That position has not yet been demonstrated end to end.
+Disagreement with the exclusion in this document is welcome as an issue. The most useful form it can take is specific: which of the five requirements fails, and on what evidence.
 
 Please use issues for contested questions and pull requests for concrete textual changes. Badges, visual identity, and promotional language are not current priorities.
 
 ## Changes in proposed draft v0.5
 
-- Added “Worked example: Anthropic, PBC and Claude”, applying all five H3 requirements and recording where the case currently fails.
-- Added P7 on whether a failed first application makes H3 useless in practice.
-- Extended P6 with the evidentiary weakness of the first live case.
-- Added an “advance exclusions” item to the Human Impact Statement.
-- Added a row for H3 advance exclusions to the mechanisms table.
+- Added H3b, distinguishing declared exclusions from publicly recognized ones, with a table of what differs.
+- Declared Anthropic, PBC as the party this draft excludes, with conduct, grounds, scope, review date (2027-06-30), and correction route.
+- Recorded the two costs of that declaration: it is the author's judgment, and it cannot support the OSD reform argument.
+- Replaced the earlier worked example (which recorded a failing verdict) with the declaration, keeping its requirement-by-requirement assessment.
+- Rewrote P7 around the risk that declaring quietly replaces recognizing.
+- Added an “advance exclusions” item to the Human Impact Statement and a row for H3/H3b exclusions to the mechanisms table.
 
 ## Changes in proposed draft v0.4
 
